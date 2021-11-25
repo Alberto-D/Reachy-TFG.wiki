@@ -9,10 +9,5 @@ The first step to make this project is to know how to make and edit 3D pieces in
 [[https://github.com/Alberto-D/Reachy-TFG/blob/master/Pieces/Motor_head_support.png|alt=octocat]]
 
 
-To start the TFG I have to print Reachys head, first I use FreeCAD to cut a piece of the head in so it is no necessary to print the whole head just to test if the motors fit.
-
-
-The file Head-back v3.stl appears in FreeCAD as a Mesh, so i made a Mesh in the form of a cube to later perform the boolean AND operation an the just  the part of the head that i need (the attachment of the motors).
-
-
-Doing that the error "EXPORT-WARNING: Exported object may not be a valid 2-manifold and may need repair  freecad" appears, and after a while the solution that worked was to use the file head-back_head v3.step which FreeCAD detects as a Part and not a Mesh.
+## The software part of things
+A Raspberry Pi 3B+ running Ubuntu server 20.04 and using ROS 2 will be the brein of our Reachy, so the first step is to set up the Raspberry Pi with Ubuntu server and instaling ROS 2, which is fairly simple.
