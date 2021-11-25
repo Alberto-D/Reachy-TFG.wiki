@@ -4,6 +4,10 @@ The main goal of this project is to build a simplified version of the Reachy rob
 ## The hardware part of things
 
 The first step to make this project is to know how to make and edit 3D pieces in order to be able to modify the Reachy pieces provided by the Pollen community to fit our version of Reachy. The first part to make is a support to check if the chosen mottors fit in the head.
+
+<p align="center">
+<img src="/Motor_head_support.png" alt="Generic version"></a>
+</p>
 [[https://github.com/Alberto-D/Reachy-TFG/Motor_head_support.png|alt=octocat]]
 
 
