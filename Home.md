@@ -9,9 +9,5 @@ The first step to make this project is to know how to make and edit 3D pieces in
 [[https://github.com/Alberto-D/Reachy-TFG/blob/master/Pieces/Motor_head_support.png|alt=octocat]]
 
 
-<p align="center">
-<img src="/Pieces/Motor_head_support.png" alt="Generic version"></a>
-</p>
-
 ## The software part of things
 A Raspberry Pi 3B+ running Ubuntu server 20.04 and using ROS 2 will be the brein of our Reachy, so the first step is to set up the Raspberry Pi with Ubuntu server and instaling ROS 2, which is fairly simple.
