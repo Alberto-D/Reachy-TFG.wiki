@@ -1,7 +1,10 @@
-To start the TFG i have to print Reachys head, first i use FreeCAD to cut a piece of the head so i don't have to print the whole head just to see if the motors fit.
+# The simplified Reachy project.
+The main goal of this project is to build a simplified version of the Reachy robot from https://www.pollen-robotics.com/reachy/ using only two motor for the plain and tilt movements of the neck and building only the head.
+
+To start the TFG I have to print Reachys head, first I use FreeCAD to cut a piece of the head in so it is no necessary to print the whole head just to test if the motors fit.
 
 
 The file Head-back v3.stl appears in FreeCAD as a Mesh, so i made a Mesh in the form of a cube to later perform the boolean AND operation an the just  the part of the head that i need (the attachment of the motors).
 
 
-Doing that the error "EXPORT-WARNING: Exported object may not be a valid 2-manifold and may need repair  freecad" appears, and after a while the only solution that worked was to use the file head-back_head v3.step which FreeCAD detects as a Part and not a Mesh.
+Doing that the error "EXPORT-WARNING: Exported object may not be a valid 2-manifold and may need repair  freecad" appears, and after a while the solution that worked was to use the file head-back_head v3.step which FreeCAD detects as a Part and not a Mesh.
