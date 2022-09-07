@@ -1,10 +1,5 @@
 # The simplified Reachy project.
 The main goal of this project is to build a simplified version of the Reachy robot from https://www.pollen-robotics.com/reachy/ using only two motor for the plain and tilt movements of the neck and building only the head.
-![](RackMultipart20220907-1-3y3c9v_html_65294a5f238d18e5.png)
-
-ESCUELA TÉCNICA SUPERIOR DE INGENIERÍA DE TELECOMUNICACIÓN
-
-GRADO EN INGENIERÍA DE ROBÓTICA SOFTWARE
 
 **TRABAJO FIN DE GRADO**
 
@@ -20,10 +15,7 @@ Curso académico 2021/2022
 
 Desde la primera aparición del término "robot" en la obra _Rossum's Universal Robots,_ los humanos han imaginado máquinas con las que interactuar. A lo largo de la historia se han creado multitud de robots humanoides que permitan una interacción cómoda con personas, desde el precario Elektro de Joseph Barnett hasta la innovadora Sophia, creada por la compañía Hanson Robotics.
 
-Este proyecto pretende crear una versión simplificada del robot Reachy
-
-# 1
-, un robot humanoide de acceso libre de la empresa Pollen Robotics creado precisamente para interactuar con personas. Esta versión utilizará ROS (_Robot Operating System_) para controlar las funciones y una Raspberry Pi como procesador, por lo que su coste será mucho menor que el del proyecto original.
+Este proyecto pretende crear una versión simplificada del robot Reachy, un robot humanoide de acceso libre de la empresa Pollen Robotics creado precisamente para interactuar con personas. Esta versión utilizará ROS (_Robot Operating System_) para controlar las funciones y una Raspberry Pi como procesador, por lo que su coste será mucho menor que el del proyecto original.
 
 La realización de este proyecto se fundamenta en tres partes principales (o esenciales): movimiento, visión e interacción con el humano, que se desarrollarán de forma separada para unirse finalmente obteniendo un robot que pueda realizar las tres tareas de forma coordinada.
 
@@ -31,143 +23,8 @@ Como resultado de este trabajo, se ha obtenido un robot funcional fabricado desd
 
 En conclusión, pese a los problemas producidos por la incompatibilidad del hardware, se ha creado un robot con una autonomía elevada, modular y que se puede modificar fácilmente, ya sea para añadir o eliminar funcionalidades.
 
-# Índice
 
-[Resumen 2](#_Toc113434506)
-
-[Tabla de contenido 5](#_Toc113434507)
-
-[Introducción 6](#_Toc113434508)
-
-[Robótica: Introducción general a la robótica 6](#_Toc113434509)
-
-[Robótica social: Qué es y para qué se usa 7](#_Toc113434510)
-
-[Robots sociales 7](#_Toc113434511)
-
-[Pepper 7](#_Toc113434512)
-
-[Nao 8](#_Toc113434513)
-
-[Asistentes de voz 9](#_Toc113434514)
-
-[Estructura del trabajo 10](#_Toc113434515)
-
-[Objetivos y metodología 11](#_Toc113434516)
-
-[Objetivos 11](#_Toc113434517)
-
-[Metodología 12](#_Toc113434518)
-
-[Plan de trabajo 13](#_Toc113434519)
-
-[Elección de software 13](#_Toc113434520)
-
-[Visión artificial. 13](#_Toc113434521)
-
-[Comunicación 14](#_Toc113434522)
-
-[Movimiento 14](#_Toc113434523)
-
-[Impresión 3D 14](#_Toc113434524)
-
-[Coordinación de comportamientos 15](#_Toc113434525)
-
-[Descripción del trabajo desarrollado 16](#_Toc113434526)
-
-[Sistema operativo 16](#_Toc113434527)
-
-[ROS 16](#_Toc113434528)
-
-[Diálogo 18](#_Toc113434529)
-
-[Visión artificial 19](#_Toc113434530)
-
-[Seguir caras 19](#_Toc113434531)
-
-[Seguir cubos 20](#_Toc113434532)
-
-[Movimiento 22](#_Toc113434533)
-
-[Movimiento del cuello 23](#_Toc113434534)
-
-[Movimiento de las antenas 24](#_Toc113434535)
-
-[Impresión 3D 25](#_Toc113434536)
-
-[Soporte de las antenas 25](#_Toc113434537)
-
-[Cara 26](#_Toc113434538)
-
-[Cuello 28](#_Toc113434539)
-
-[Implementación del Reachy 31](#_Toc113434540)
-
-[Manual de usuario 32](#_Toc113434541)
-
-[Conclusiones y trabajos futuros 33](#_Toc113434542)
-
-[Bibliografía 35](#_Toc113434543)
-
-## Tabla de contenido
-
-[1 Video demostración de movimiento del robot Atlas 6](#_Toc113434544)
-
-[2 Imagen del robot Pepper. 8](#_Toc113434545)
-
-[3 Imagen del robot Nao. 8](#_Toc113434546)
-
-[4 Asistente de voz Google nest mini 9](#_Toc113434547)
-
-[5 Robot Reachy completo. 11](#_Toc113434548)
-
-[6 Representación esquemática del desarrollo por etapas. 12](#_Toc113434549)
-
-[7 Esquema de funcionamiento de DialogFlow. 18](#_Toc113434550)
-
-[8 Visualización de división en sectores y reconocimiento de cara. 20](#_Toc113434551)
-
-[9 Imagen con cubo amarillo detectado (izq.) y filtro de color(der.) 21](#_Toc113434552)
-
-[10 Imagen con cubo azul detectado (izq.) y filtro de color(der.) 21](#_Toc113434553)
-
-[11 Video demostración del filtro de color 21](#_Toc113434554)
-
-[12 Dynamixel AX18 (izq.) y XL-320 (der.). 22](#_Toc113434555)
-
-[13 Prototipo de la cabeza para probar el seguimiento. 23](#_Toc113434556)
-
-[14 Video demostracion de movimiento 24](#_Toc113434557)
-
-[16 Pieza completa (izq.) y primera parte impresa (der.). 25](/C:/Users/alber/Downloads/TFGV3%20corregido.docx#_Toc113434558)
-
-[16 Dos primeras iteraciones de la pieza (izq.) y pieza que sujeta la antena (der.). 26](#_Toc113434559)
-
-[17 Interfaz motor-antena final. 26](#_Toc113434560)
-
-[19 Diferentes prototipos de la cara de Reachy. 26](/C:/Users/alber/Downloads/TFGV3%20corregido.docx#_Toc113434561)
-
-[19 Parte posterior de la cara modificada para el uso de una sola cámara. 27](#_Toc113434562)
-
-[21 Parte delantera de la cabeza de Reachy impresa en 3D 27](/C:/Users/alber/Downloads/TFGV3%20corregido.docx#_Toc113434563)
-
-[21 Parte trasera de la cabeza. 27](#_Toc113434564)
-
-[22 Pieza trasera de la cabeza impresa con motores 28](#_Toc113434565)
-
-[23 Orbita joint (izq.) y cuello modificado (der.). 28](#_Toc113434566)
-
-[24 Cuello modificado impreso 29](#_Toc113434567)
-
-[26 Conexión modificada (azul) y original (blanco). 29](/C:/Users/alber/Downloads/TFGV3%20corregido.docx#_Toc113434568)
-
-[27 Conexión de la cabeza y el cuello modificada impresa 29](/C:/Users/alber/Downloads/TFGV3%20corregido.docx#_Toc113434569)
-
-[27 Estructura de Reachy completa. 30](#_Toc113434570)
-
-[28 Reachy completo 30](#_Toc113434571)
-
-## Introducción
+### Introducción
 
 ## Robótica: Introducción general a la robótica
 
