@@ -337,37 +337,3 @@ También he aprendido haciendo este proyecto, que el hardware no es tan fácil c
 ## Bibliografía
 
 Mena, A. A., González, F. J., & Galván, R. S. (1999). _DESARROLLO POR ETAPAS: UNA NUEVA GENERACIÓN DE PROCESOS DE DESARROLLO._
-
-[1](#sdfootnote1anc)Discover Reachy, a robotic platform based on AI – Reachy by Pollen Robotics, an open-source programmable humanoid robot. (s/f). Pollen-robotics.com. Recuperado el 7 de septiembre de 2022, de [https://www.pollen-robotics.com/reachy/](https://www.pollen-robotics.com/reachy/)
-
-[2](#sdfootnote2anc) anónimo. (2021, julio 1). Se suspendió la producción del famoso robot Pepper. infobae. [https://www.infobae.com/america/tecno/2021/07/01/se-suspendio-la-produccion-del-famoso-robot-pepper/](https://www.infobae.com/america/tecno/2021/07/01/se-suspendio-la-produccion-del-famoso-robot-pepper/)
-
-[3](#sdfootnote3anc) RdR. (2020, febrero 3). 🥇 Robot Humanoide NAO; características y precio en 2020. REVISTA DE ROBOTS. [https://revistaderobots.com/robots-y-robotica/robot-nao-caracteristicas-y-precio/](https://revistaderobots.com/robots-y-robotica/robot-nao-caracteristicas-y-precio/)
-
-[4](#sdfootnote4anc) About: Nao (robot). (s/f). DBpedia. Recuperado el 12 de abril de 2022, de [https://dbpedia.org/page/Nao\_(robot)](https://dbpedia.org/page/Nao_(robot))
-
-[5](#sdfootnote5anc) Asistentes virtuales de voz. (2019, octubre 11). Marketing-xxi.com. [https://www.marketing-xxi.com/voice-search-asistentes-voz-altavoces-inteligentes-seo-sem/asistentes-virtuales-voz](https://www.marketing-xxi.com/voice-search-asistentes-voz-altavoces-inteligentes-seo-sem/asistentes-virtuales-voz)
-
-[6](#sdfootnote6anc)[https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&ved=2ahUKEwjP3L73iMv5AhVL2xoKHXslAdAQFnoECAYQAQ&url=https%3A%2F%2Fdialnet.unirioja.es%2Fdescarga%2Farticulo%2F565251.pdf&usg=AOvVaw1YeEbZ-3PSHqsLE9PB5RTt](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&ved=2ahUKEwjP3L73iMv5AhVL2xoKHXslAdAQFnoECAYQAQ&url=https%3A%2F%2Fdialnet.unirioja.es%2Fdescarga%2Farticulo%2F565251.pdf&usg=AOvVaw1YeEbZ-3PSHqsLE9PB5RTt)
-
-[7](#sdfootnote7anc)[https://www.ros.org/](https://www.ros.org/)
-
-[8](#sdfootnote8anc)[https://github.com/ros-drivers/usb\_cam/tree/ros2](https://github.com/ros-drivers/usb_cam/tree/ros2)
-
-[9](#sdfootnote9anc)[https://gitlab.com/Jaco-Assistant/Jaco-Master](https://gitlab.com/Jaco-Assistant/Jaco-Master)
-
-[10](#sdfootnote10anc)[https://github.com/aws-robotics/lex-ros2](https://github.com/aws-robotics/lex-ros2)
-
-[11](#sdfootnote11anc)[https://dialogflow.cloud.google.com/](https://dialogflow.cloud.google.com/)
-
-[12](#sdfootnote12anc)[https://github.com/IntelligentRoboticsLabs/gb\_dialog](https://github.com/IntelligentRoboticsLabs/gb_dialog)
-
-[13](#sdfootnote13anc)[https://www.cstr.ed.ac.uk/projects/festival/](https://www.cstr.ed.ac.uk/projects/festival/)
-
-[14](#sdfootnote14anc)[https://github.com/ros-drivers/usb\_cam/tree/ros2](https://github.com/ros-drivers/usb_cam/tree/ros2)
-
-[15](#sdfootnote15anc)[http://wiki.ros.org/usb\_cam](http://wiki.ros.org/usb_cam)
-
-[16](#sdfootnote16anc)[http://wiki.ros.org/dynamixel](http://wiki.ros.org/dynamixel)
-
-[17](#sdfootnote17anc)[https://cad.onshape.com/documents/5a9e7c88f6e1068df540bf7a/w/a0a08cc5a2a1d3ad8b96785c/e/a661d6a7df21bf59ff5454f5](https://cad.onshape.com/documents/5a9e7c88f6e1068df540bf7a/w/a0a08cc5a2a1d3ad8b96785c/e/a661d6a7df21bf59ff5454f5)
