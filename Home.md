@@ -1,6 +1,3 @@
-# The simplified Reachy project.
-The main goal of this project is to build a simplified version of the Reachy robot from https://www.pollen-robotics.com/reachy/ using only two motor for the plain and tilt movements of the neck and building only the head.
-
 **TRABAJO FIN DE GRADO**
 
 **CONSTRUCCIÓN Y DESPLIEGUE DEL ROBOT REACHY SIMPLIFICADO**
@@ -11,7 +8,7 @@ Tutor: José Miguel Guerrero Hernández
 
 Curso académico 2021/2022
 
-## Resumen
+# Resumen
 
 Desde la primera aparición del término "robot" en la obra _Rossum's Universal Robots,_ los humanos han imaginado máquinas con las que interactuar. A lo largo de la historia se han creado multitud de robots humanoides que permitan una interacción cómoda con personas, desde el precario Elektro de Joseph Barnett hasta la innovadora Sophia, creada por la compañía Hanson Robotics.
 
@@ -24,7 +21,7 @@ Como resultado de este trabajo, se ha obtenido un robot funcional fabricado desd
 En conclusión, pese a los problemas producidos por la incompatibilidad del hardware, se ha creado un robot con una autonomía elevada, modular y que se puede modificar fácilmente, ya sea para añadir o eliminar funcionalidades.
 
 
-### Introducción
+# Introducción
 
 ## Robótica: Introducción general a la robótica
 
@@ -32,9 +29,6 @@ El diccionario de Oxford define la robótica como la técnica que se utiliza en 
 
 A pesar de esto, el término robot ha evolucionado desde su creación, pasando de ser usado en instalaciones industriales hasta a llegar a abarcar desde asistentes de comunicación hasta máquinas de forma humanoide capaces de moverse e interactuar con su entorno mejor que la gran mayoría de las personas.
 
-[![](RackMultipart20220907-1-3y3c9v_html_a838a49cc5df27c2.jpg)](https://www.youtube.com/embed/tF4DML7FIWk?feature=oembed)
-
-1_Video demostración de movimiento del robot Atlas_
 
 En la actualidad se está viviendo el auge de los robots domésticos. En contraste con los industriales, estos robots son más ligeros, más pequeños y menos potentes, lo que les permite compartir espacio con personas sin suponer un peligro para estas. Dentro de estos robots domésticos encontramos aquellos que ayudan en tareas domésticas como aspiradoras automáticas, que usan un mapa de la casa para limpiar de la manera más eficiente posible, o robots que dosifican la comida de las mascotas y las entretienen para hacer su día a día más llevadero. También se incluyen en los robots domésticos los que se comunican de forma directa con las personas, como los asistentes de voz o robots educativos. Estos últimos, que existen para interactuar con humanos de la forma más natural posible, se conocen como robots sociales.
 
@@ -54,45 +48,24 @@ Gracias a su capacidad de habla es capaz de dar conferencias o clases en hasta 1
 
 También puede usarse como herramienta educativa a diferentes niveles, pues se puede programar usando Choregraphe (una programación que se realiza en bloques), muy sencilla e intuitiva), Python o C++ (lenguajes de programación clásicos y más potentes)
 
-A pesar de su fama, el robot Pepper cesó su fabricación
-
-# 2
- en el año 2021 debido a sus bajas ventas y su alto coste (44000$).
-
-![](RackMultipart20220907-1-3y3c9v_html_68c270a50ad23c08.jpg)
-
-2_Imagen del robot Pepper._
+A pesar de su fama, el robot Pepper cesó su fabricación en el año 2021 debido a sus bajas ventas y su alto coste (44000$).
 
 ### Nao
 
-NAO fue el primer _robot_ creado por _SoftBank__Robotic_
-_# 3__en el año 2004, actualizado en los años 2006, 2011, 2012 2014 y 2018_. Este robot humanoide se ha usado en diversos ámbitos, desde la educación (gracias a la facilidad de programarlo usando métodos visuales como NaoQi), hasta en residencias de ancianos, donde el robot humanoide se usaba para entretener y dar compañía a los residentes.
+NAO fue el primer _robot_ creado por _SoftBank__Robotics_ en el año 2004, actualizado en los años 2006, 2011, 2012 2014 y 2018_. Este robot humanoide se ha usado en diversos ámbitos, desde la educación (gracias a la facilidad de programarlo usando métodos visuales como NaoQi), hasta en residencias de ancianos, donde el robot humanoide se usaba para entretener y dar compañía a los residentes.
 
-Este robot sustituyo
-
-# 4
- en 2007 a Aibo, el perro robot de Sony como plataforma estándar para la Robocup, un proyecto fundado en 1997 para promover la investigación sobre inteligencia artificial usando competiciones entre robots autónomos. En esta competición se usan 6 de estos robots en dos equipos para jugar partidos futbol de forma autónoma.
+Este robot sustituyo en 2007 a Aibo, el perro robot de Sony como plataforma estándar para la Robocup, un proyecto fundado en 1997 para promover la investigación sobre inteligencia artificial usando competiciones entre robots autónomos. En esta competición se usan 6 de estos robots en dos equipos para jugar partidos futbol de forma autónoma.
 
 También se ha usado en residencias de ancianos y hospitales para ayudar a niños con autismo ya que, debido a su forma y su interactividad, permite comunicarse a pacientes que no son capaces de hacerlo con personas.
-
-![](RackMultipart20220907-1-3y3c9v_html_1b705aa134937078.png)
-
-3_Imagen del robot Nao._
 
 A pesar de haber sido creado en parte como robot educativo, su precio lo excluye de la mayoría de los centros en los que podría usarse, por lo que se ve relegado a su uso en universidades o centros privados.
 
 ### Asistentes de voz
 
-Ajustándose a la definición, existen también otro tipo de robots sociales: los asistentes de voz. Son programas
-
-# 5
- de software basados en la inteligencia artificial capaces de reconocer el lenguaje hablado y responder a comandos de voz para ejecutar una serie de tareas como controlar luces, responder preguntas, realizar listas, etc. de modo que posibilitan a los usuarios interactuar con diferentes plataformas y hardware mediante la voz.
+Ajustándose a la definición, existen también otro tipo de robots sociales: los asistentes de voz. Son programas de software basados en la inteligencia artificial capaces de reconocer el lenguaje hablado y responder a comandos de voz para ejecutar una serie de tareas como controlar luces, responder preguntas, realizar listas, etc. de modo que posibilitan a los usuarios interactuar con diferentes plataformas y hardware mediante la voz.
 
 Al contrario que el resto de los robots sociales, el problema de los asistentes de voz no es su precio, sino su forma. La mayoría de estos asistentes de voz utilizan un smartphone como hardware, por lo que su coste es casi nulo, y otros utilizan altavoces inteligentes en los que la presencia de un asistente virtual es más un añadido que un elemento principal. En ambos casos los problemas son el mismo, una forma poco o nada interactiva y un entorno demasiado cerrado como para investigar.
 
-![](RackMultipart20220907-1-3y3c9v_html_a55a204ee364a488.png)
-
-4_Asistente de voz Google nest mini_
 
 ## Estructura del trabajo
 
