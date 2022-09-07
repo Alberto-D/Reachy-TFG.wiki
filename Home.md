@@ -75,24 +75,18 @@ Este documento se dividirá en 4 bloques principales que a su vez se dividirán 
 - **Diseño de Reachy** , en el que se explicará cómo se han diseñado las piezas necesarias para adaptar el modelo de Reachy a una versión simplificada, el hardware elegido para hacerlo funcionar y el software utilizado para controlar y coordinar las diferentes funciones de Reachy.
 - **Implementación de Reachy,** donde seexplicará cómo se ha realizado la integración de todos los comportamientos y funcionalidades de Reachy, así como un manual de usuario que muestre como interactuar con Reachy.
 
-## Objetivos y metodología
+# Objetivos y metodología
 
 ## Objetivos
 
 El objetivo principal de este trabajo es recrear una versión del robot Reachy con capacidades limitadas y un presupuesto asequible. Para ello se investigarán las posibles alternativas para los motores, así como los controladores y el resto de las piezas. Para que el proyecto sea realmente asequible, se usará como procesador una Raspberry pi 4 con 4 gigas de RAM, con Ubuntu como sistema operativo y el middleware ROS, ambos de acceso libre.
 
-![](RackMultipart20220907-1-3y3c9v_html_68f8bb72a4f9aa77.png)
-
-5_Robot Reachy completo._
 
 En el proyecto se recreará el cuello y la cabeza de Reachy, ambos simplificados para obtener un funcionamiento similar. Este robot deberá ser capaz de obedecer a las órdenes de una persona y mantener una conversación con esta, moviéndose para mirarle cuando hable y respondiendo de forma física y verbal.
 
 ## Metodología
 
-Para realizar este trabajo se va a utilizar el desarrollo por etapas
-
-# 6
-(Mena, González, & Galván, 1999), un modelo usado generalmente en la ingeniería de software pero que en este caso se aplicará también al hardware, como en la impresión 3D.
+Para realizar este trabajo se va a utilizar el desarrollo por etapas (Mena, González, & Galván, 1999), un modelo usado generalmente en la ingeniería de software pero que en este caso se aplicará también al hardware, como en la impresión 3D.
 
 Este modelo de desarrollo se caracteriza por mostrar al cliente el software en diferentes estados sucesivos de desarrollo, y consta de cinco fases:
 
@@ -101,10 +95,6 @@ Este modelo de desarrollo se caracteriza por mostrar al cliente el software en d
 - Fase de desarrollo.
 - Fase de pruebas y evaluación.
 - Fase de lanzamiento.
-
-![](RackMultipart20220907-1-3y3c9v_html_ada719d0fe2cd471.png)
-
-6_Representación esquemática del desarrollo por etapas._
 
 ## Plan de trabajo
 
@@ -168,10 +158,7 @@ Al comenzar el proyecto se pensaba usar las últimas versiones de los programas 
 
 ### ROS
 
-ROS
-
-# 7
- o _Robot Operating System_ es un middleware de código abierto formado por un conjunto de bibliotecas de software y herramientas que ayudan a crear aplicaciones robóticas. Desde controladores hasta algoritmos de última generación y con potentes herramientas de desarrollo, ROS contiene todo lo necesario para crear proyectos de robótica. Actualmente se divide en 2 ramas: ROS y ROS 2, que se desarrollan de forma paralela en diferentes distribuciones.
+ROS o _Robot Operating System_ es un middleware de código abierto formado por un conjunto de bibliotecas de software y herramientas que ayudan a crear aplicaciones robóticas. Desde controladores hasta algoritmos de última generación y con potentes herramientas de desarrollo, ROS contiene todo lo necesario para crear proyectos de robótica. Actualmente se divide en 2 ramas: ROS y ROS 2, que se desarrollan de forma paralela en diferentes distribuciones.
 
 ROS funciona usando procesos llamados **nodos**. Cada nodo realiza una tarea distinta: por ejemplo, un nodo podría leer la hora del día del ordenador, mientras que otro podría recibir la hora y comunicarla por voz. Para permitir la comunicación asíncrona entre nodos se usan _ **topics** _, canales en los que los nodos **publican** información. Si su propósito es dar información a otros, o a los que se **suscriben** si van a leer cierta información y procesarla, estos _topics_ tienen nombre como _/hora_ o _/sector_, que se utilizan para identificarlos suscribirse y publicar. Cada nodo puede ser a la vez suscriptor de uno o más nodos y publicar en uno o varios nodos, y pueden usar distintos mensajes: como _int64_ si solo se quiere publicar un número, o _string_ si se quiere publicar una palabra, una frase o mensajes propios con varios parámetros para usos más específicos.
 
@@ -181,14 +168,7 @@ La intención inicial era usar la versión LTS (_Long Term Support_) más modern
 
 Tras elegir esta distribución, se comenzaron a investigar formas de implementar las funciones necesarias para el proyecto: diálogo, movimiento de los motores y visión artificial.
 
-Existen códigos creados que permiten el uso de la cámara por USB
-
-# 8
- y el control de los motores. Al contrario que con el soporte para la visión artificial, el soporte del diálogo es escaso. Existen opciones, como Jaco
-# 9
- , que se ejecutan por completo en la maquina anfitriona, pero debido a las limitaciones de potencia y almacenamiento del procesador elegido, se ha preferido usar una implementación que funcione en la nube. En este caso se podría usar la implementación de lex-ros2
-# 10
- que se vale de los AWS (Amazon Web Services) de Amazon para procesar el dialogo y enviar una respuesta.
+Existen códigos creados que permiten el uso de la cámara por USB y el control de los motores. Al contrario que con el soporte para la visión artificial, el soporte del diálogo es escaso. Existen opciones, como Jaco, que se ejecutan por completo en la maquina anfitriona, pero debido a las limitaciones de potencia y almacenamiento del procesador elegido, se ha preferido usar una implementación que funcione en la nube. En este caso se podría usar la implementación de lex-ros2, que se vale de los AWS (Amazon Web Services) de Amazon para procesar el dialogo y enviar una respuesta.
 
 A pesar del del potencial de la implementación usando el AWS de Amazon, han surgido problemas como su incompatibilidad con la distribución de ROS 2 Foxy Fitzroy, pues solo es compatible con una versión anterior de ROS 2 (Dashing Diademata, cuya EOL _(End Of Life_) fue en mayo de 2022). Además, esta versión solo es compatible con Ubuntu 18.
 
@@ -196,23 +176,11 @@ Por esta razón, y dado que el objetivo del proyecto no contempla la migración 
 
 ## Diálogo
 
-El diálogo es la forma principal de interactuar con Reachy: permite comunicarse con él, darle órdenes o ayudarle cuando no sepa qué hacer. Para integrar esta función se ha utilizado Dialogflow
+El diálogo es la forma principal de interactuar con Reachy: permite comunicarse con él, darle órdenes o ayudarle cuando no sepa qué hacer. Para integrar esta función se ha utilizado Dialogflow, una API (Application Programming Interface) de Google que es capaz de entender el lenguaje natural y que provee infraestructura para recrear conversaciones y construir diálogos con el fin de interactuar con el usuario de manera fluida.
 
-# 11
-, una API (Application Programming Interface) de Google que es capaz de entender el lenguaje natural y que provee infraestructura para recrear conversaciones y construir diálogos con el fin de interactuar con el usuario de manera fluida.
-
-Para integrar esta API en ROS se ha usado la implementación de Inteligent Robotics Lab
-
-# 12
- para la detección del habla y Festival
-# 13
-para controlar el sonido y traducir el texto a sonido (_text to speech)_. Se usan el nodo _Reachy\_speech_ de creación propia y el launcher _gb\_dialog\_services\_soundplay_ de gb\_dialog.
+Para integrar esta API en ROS se ha usado la implementación de Inteligent Robotics Lab para la detección del habla y Festival para controlar el sonido y traducir el texto a sonido (_text to speech)_. Se usan el nodo _Reachy\_speech_ de creación propia y el launcher _gb\_dialog\_services\_soundplay_ de gb\_dialog.
 
 El nodo _Reachy\_speech_ publica en el nodo _action_ qué acción se ha pedido por voz.
-
-![](RackMultipart20220907-1-3y3c9v_html_443be1fc580e679.png)
-
-7_Esquema de funcionamiento de DialogFlow._
 
 Toda la comunicación hablada se realizará en inglés, pues la detección de frases en ese idioma es mucho más robusta que en español. Las frases para interactuar con Reachy pueden variar ligeramente y aun así se puede interactuar correctamente con él. Por ejemplo, para pedirle que te siga se pueden usar frases como: _Follow me, ¿Can you follow me?_ o _Follow a person_.
 
@@ -220,12 +188,7 @@ Toda la comunicación hablada se realizará en inglés, pues la detección de fr
 
 Para la visión se ha usado la cámara web Logitech modelo brio ultra HD pro con una resolución de 4k y con conexión por USB. Se ha utilizado este modelo por ser el más accesible a la hora de realizar el trabajo, pero es sustituible por cualquier otra webcam siempre que tenga una resolución mayor o igual a 480 por 640.
 
-En un principio al usar ROS2 se iba a usar el controlador implementado en ros-drivers
-
-# 14
-, pero tras cambiar de versión se ha usado la implementación oficial de ROS
-# 15
-.
+En un principio al usar ROS2 se iba a usar el controlador implementado en ros-drivers, pero tras cambiar de versión se ha usado la implementación oficial de ROS.
 
 La detección visual se realiza usando dos nodos, uno que captura las imágenes de la cámara y las publica llamado _usb\_cam camera\_publisher_ y otro que se suscribe, _usb\_cam camera\_subscriber_ a estas imágenes y al topic _/action_. De esta forma recibe la información de qué debe hacer, analiza las imágenes y usando un mapa de 9 sectores, con 3 columnas en el eje X y 3 filas en el eje Y, detecta en cual se encuentra el objetivo a seguir y lo comunica usando un mensaje _MotorMsg_ publicado el topic _/motor\_msg._ Este mensajeluego será leído el controlador de los motores, y contiene 5 elementos. Dependiendo del mensaje que reciba desde el diálogo, este proceso podrá:
 
@@ -234,10 +197,6 @@ La detección visual se realiza usando dos nodos, uno que captura las imágenes 
 Para realizar el seguimiento de caras se usa la función faceCascade.detectMultiScale de openCV, que proporciona las coordenadas de todas las caras que se detectan en pantalla. Tras esto se filtran los datos para eliminar caras que sean demasiado pequeñas o grandes para evitar errores, y se elige seguir a la persona que se encuentre más cerca del robot. Si dos personas se encuentran a la misma distancia se sigue a la primera que se ha detectado.
 
 Una vez se tienen las coordenadas de la persona, se saca el sector en el que se encuentra y se publica un mensaje en _/motor\_msg_ con la información necesaria.
-
-![](RackMultipart20220907-1-3y3c9v_html_ae2d55f68fe4c98c.png)
-
-8_Visualización de división en sectores y reconocimiento de cara._
 
 ### Seguir cubos
 
@@ -249,32 +208,15 @@ Por defecto, se seguirá a una persona si se pide tan solo seguir a algo. Si se 
 
 En caso usar el "modo de seguimiento", si Reachy no encuentra ningún objetivo, pedirá ayuda, tras lo que se le podrá decir si el objetivo se encuentra a su derecha o a su izquierda.
 
-![](RackMultipart20220907-1-3y3c9v_html_801ac5119b2d2443.png)
-
-9_Imagen con cubo amarillo detectado (izq.) y filtro de color(der.)_
-
-![](RackMultipart20220907-1-3y3c9v_html_c5ef3704c104505c.png)
-
-10_Imagen con cubo azul detectado (izq.) y filtro de color(der.)_
-
-[![](RackMultipart20220907-1-3y3c9v_html_fd8cdd7d2422bc4e.jpg)](https://www.youtube.com/embed/KngwEZfFcAk?feature=oembed)
-
-11_Video demostración del filtro de color_
 
 ## Movimiento
 
 Para permitir que el robot se mueva se han usado dos tipos de motores: dos servomotores Dynamixel AX18-A (análogo al modelo AX12 de la misma compañía, pero más moderno) para el movimiento del cuello, y dos Dynamixel XL-320 para el movimiento de las antenas.
 
-![Shape1](RackMultipart20220907-1-3y3c9v_html_d53fb78c5c5198d8.gif)
-
-12_Dynamixel AX18 (izq.) y XL-320 (der.)._
 
 Estos servomotores funcionan usando 3 pines: Voltaje, tierra y un pin de datos, que usa una comunicación asíncrona Duplex Serial, por lo que será necesario un controlador externo para traducir los datos. En este caso se ha usado el adaptador U2D2 y su set de PCB, junto con una fuente de alimentación de 12 voltios y 5 amperios.
 
-Para controlar los motores usando ROS se ha usado la implementación de Dynamixel
-
-# 16
- y un programa que se encuentra en [_dynamixel\_sdk\_examples_](https://github.com/Alberto-D/Reachy-TFG/tree/master/Code/DynamixelSDK/ros/dynamixel_sdk_examples)_motor\_controller_ que se suscribe al topic _/motor\_msg_. De esta forma el programa lee los mensajes del topic que le dicen dónde debe moverse, sin importar si está siguiendo a una persona o a un cubo.
+Para controlar los motores usando ROS se ha usado la implementación de Dynamixel y un programa que se encuentra en [_dynamixel\_sdk\_examples_](https://github.com/Alberto-D/Reachy-TFG/tree/master/Code/DynamixelSDK/ros/dynamixel_sdk_examples)_motor\_controller_ que se suscribe al topic _/motor\_msg_. De esta forma el programa lee los mensajes del topic que le dicen dónde debe moverse, sin importar si está siguiendo a una persona o a un cubo.
 
 Se ha usado además la aplicación Dynamixel Wizard 2.0 para configurar el identificador y la velocidad de movimiento de los motores, limitándola para evitar que el exceso de velocidad dañe el cuello del robot debido a la inercia producida por el peso de la cabeza.
 
@@ -291,9 +233,6 @@ Para el seguimiento, el programa toma la posición actual de ambos motores. Si e
 
 Para el resto de las acciones se comprueba el campo _motor\_action_ y dependiendo del mensaje se toman diferentes acciones. Por ejemplo, si la acción es negar se mueve el motor con ID 1 hacia un lado y hacia el otro para simular que está negando con la cabeza, si el mensaje es asentir se mueve el motor con ID 1 hacia arriba y hacia abajo.
 
-![Shape2](RackMultipart20220907-1-3y3c9v_html_f79e89e4b3a975c4.gif)
-
-13_Prototipo de la cabeza para probar el seguimiento._
 
 ### Movimiento de las antenas
 
@@ -301,22 +240,12 @@ Al contrario que los motores del cuello que usan 12 voltios, los servomotores de
 
 Desgraciadamente, tras intentar usar un regulador de voltaje, una resistencia variable y un circuito divisor de tensión, no se ha conseguido mover los motores de las antenas, por lo que se han usado motores Dynamixel AX12 disponibles en el laboratorio. Debido al mayor tamaño de estos motores respecto a los XL-320, se ha tenido que modificar la cabeza de Reachy para hacer posible la sujeción de estos motores y el movimiento de las antenas.
 
-[![](RackMultipart20220907-1-3y3c9v_html_1b641798f6beaa27.jpg)](https://www.youtube.com/embed/5C3LvWXiNrA?feature=oembed)
-
-14_Video demostracion de movimiento_
 
 ## Impresión 3D
 
-A pesar de partir de la base del modelo de Reachy creado por Pollen robotics
-
-# 17
-, ha sido necesario realizar modificaciones debido a la simplificación del proyecto.
+A pesar de partir de la base del modelo de Reachy creado por Pollen robotics, ha sido necesario realizar modificaciones debido a la simplificación del proyecto.
 
 Para la impresión 3D de las piezas se ha usado la impresora modelo Sigma D25 de la empresa BCN3D, un desarrollo en espiral. Este desarrollo consiste, en este caso, en imprimir piezas pequeñas para comprobar que encajan, y tras esto ir modificándolas si fuera necesario para imprimir piezas cada vez más grandes una vez es seguro que las tolerancias son correctas. Se han producido varias iteraciones de cada pieza, pero solo se han incluido en el documento las finales.
-
-![Shape4](RackMultipart20220907-1-3y3c9v_html_db501675253280fd.gif)
-
-16_Pieza completa (izq.) y primera parte impresa (der.)._
 
 Para la modificación de piezas o creación de piezas nuevas se han usado los programas Blender y FreeCAD, ambos gratuitos. Las piezas que se han impreso para este proyecto se pueden dividir en:
 
@@ -324,57 +253,22 @@ Para la modificación de piezas o creación de piezas nuevas se han usado los pr
 
 En este caso, en vez de usar imanes y rodamientos para unir las antenas a la cabeza se usará una pieza modelada en 3D que cree una conexión fija entre los motores y la pieza que sujeta la antena.
 
-![](RackMultipart20220907-1-3y3c9v_html_6f4037c26e7003b5.jpg)
-
-16_Dos primeras iteraciones de la pieza (izq.) y pieza que sujeta la antena (der.)._
-
 También ha sido necesario modificar la interfaz que une el motor a la antena para adaptarlo a los motores AX-12.
 
-![](RackMultipart20220907-1-3y3c9v_html_aeddf9048939accc.jpg)
-
-17_Interfaz motor-antena final._
 
 ### Cara
 
 La cara original de Reachy está creada para sujetar dos cámaras que actúan de ojos, los motores de las antenas y un sistema de procesamiento. En este caso se ha usado una sola cámara, por lo que se ha modificado la parte frontal de la cabeza para usar la webcam adecuada.
 
-![Shape6](RackMultipart20220907-1-3y3c9v_html_7ec0d89a4c7d4936.gif)
-
-19_Diferentes prototipos de la cara de Reachy._
-
 Tras modificar la parte frontal, se ha retocado también el interior para eliminar los soportes para cámaras existentes, y se ha añadido un soporte para la cámara web usada.
 
-![](RackMultipart20220907-1-3y3c9v_html_b1df2eee3f613c98.png)
-
-19_Parte posterior de la cara modificada para el uso de una sola cámara._
-
-![Shape8](RackMultipart20220907-1-3y3c9v_html_7312dc1a894f349d.gif)
-
-21_Parte delantera de la cabeza de Reachy impresa en 3D_
-
 Se ha modificado también la parte trasera de la cabeza para usar los motores Dynamixel AX-12, eliminando los soportes de los motores, pues los Dynamixel AX12 pueden atornillarse directamente a la pieza. Se han modificado a su vez los agujeros de las antenas y los soportes de estas para permitir el movimiento tras haber cambiado la posición de los motores.
-
-![](RackMultipart20220907-1-3y3c9v_html_dc3c85941666163e.png)
-
-21_Parte trasera de la cabeza._
-
-![](RackMultipart20220907-1-3y3c9v_html_b0a45edb3aa45433.jpg)
-
-22_Pieza trasera de la cabeza impresa con motores_
 
 ### Cuello
 
 El cuello original de Reachy utiliza un mecanismo creado por Pollen robotics llamado Orbita, que usa tres articulaciones y tres motores para dotar a Reachy de un movimiento fluido y expresivo con 3 grados de libertad.
 
 Para simplificar este mecanismo se ha usado un sistema con dos motores y dos articulaciones simples, en la base del cuello se encuentra un motor, que gira de lado a lado, y sobre este se ha montado otro motor que se mueve de arriba abajo y sobre el que se encuentra el resto de la cabeza, permitiendo así que la cabeza de nuestro Reachy simplificado se mueva en dos direcciones., de esta forma es capaz seguir a un objeto que se mueva frente a él.
-
-![Shape9](RackMultipart20220907-1-3y3c9v_html_f078e52de51f00e1.gif)
-
-23_Orbita joint (izq.) y cuello modificado (der.)._
-
-![](RackMultipart20220907-1-3y3c9v_html_c16b5b4566260042.jpg)
-
-24_Cuello modificado impreso_
 
 También se ha adaptado el cuello que conecta con la cabeza permitiendo así imprimir en una sola pieza la conexión de los motores a la cabeza.
 
