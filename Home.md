@@ -272,23 +272,7 @@ Para simplificar este mecanismo se ha usado un sistema con dos motores y dos art
 
 También se ha adaptado el cuello que conecta con la cabeza permitiendo así imprimir en una sola pieza la conexión de los motores a la cabeza.
 
-![Shape11](RackMultipart20220907-1-3y3c9v_html_70e6bd345abc76be.gif)
-
-26_Conexión modificada (azul) y original (blanco)._
-
-![Shape13](RackMultipart20220907-1-3y3c9v_html_5a003362b4dcf644.gif)
-
-27_Conexión de la cabeza y el cuello modificada impresa_
-
 Tras diseñar todas las piezas, se puede observar en Blender una simulación del robot Reachy, y una vez impresas todas las piezas, el montaje completo del robot.
-
-![](RackMultipart20220907-1-3y3c9v_html_b179bc7a1ffe3be4.png)
-
-27_Estructura de Reachy completa._
-
-![](RackMultipart20220907-1-3y3c9v_html_df568656cbe46e93.jpg)
-
-28_Reachy completo_
 
 ## Implementación del Reachy
 
@@ -348,7 +332,7 @@ Este trabajo ha requerido multitud de competencias tanto aprendidas en la carrer
 
 También he aprendido haciendo este proyecto, que el hardware no es tan fácil como parece, se requiere bastante información para ser capaces de montar un robot que funcione, qué modelos de motor son compatibles con qué controladores, la potencia necesaria para realizar ciertas acciones y cómo estas limitan al resto del robot, o a buscar información y comprobar que no solo sea fiable sino que esté actualizada y funcional con las versiones necesarias de otros
 
-[https://github.com/Alberto-D/Reachy-TFG](https://github.com/Alberto-D/Reachy-TFG)
+
 
 ## Bibliografía
 
@@ -387,5 +371,3 @@ Mena, A. A., González, F. J., & Galván, R. S. (1999). _DESARROLLO POR ETAPAS: 
 [16](#sdfootnote16anc)[http://wiki.ros.org/dynamixel](http://wiki.ros.org/dynamixel)
 
 [17](#sdfootnote17anc)[https://cad.onshape.com/documents/5a9e7c88f6e1068df540bf7a/w/a0a08cc5a2a1d3ad8b96785c/e/a661d6a7df21bf59ff5454f5](https://cad.onshape.com/documents/5a9e7c88f6e1068df540bf7a/w/a0a08cc5a2a1d3ad8b96785c/e/a661d6a7df21bf59ff5454f5)
-
-22
