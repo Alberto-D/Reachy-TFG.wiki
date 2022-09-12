@@ -179,9 +179,7 @@ For this reason and given that the objective of the project does not contemplate
 
 ## Dialogue
 
-Dialogue is the main way to interact with Reachy: it allows you to communicate with him, give him orders or help him when he does not know what to do. To integrate this function, Dialogflow has been used
-# 8
-, an API (Application Programming Interface) from Google that can understand natural language and that provides infrastructure to recreate conversations and build dialogues in order to interact with the user in a fluid way.
+Dialogue is the main way to interact with Reachy: it allows you to communicate with him, give him orders or help him when he does not know what to do. To integrate this function, Dialogflow has been used, an API (Application Programming Interface) from Google that can understand natural language and that provides infrastructure to recreate conversations and build dialogues in order to interact with the user in a fluid way.
 
 To integrate this API into ROS, the implementation of Inteligent Robotics Lab for speech detection and Festival has been used to control sound and translate text to speech. The self-created _Reachy\_speech_ node and the gb\_dialog launcher _gb\_dialog\_services\_soundplay_ are used.
 
