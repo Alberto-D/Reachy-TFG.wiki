@@ -83,6 +83,11 @@ Sticking to the definition, there is one more type of social robots: voice assis
 
 Unlike the rest of the social robots, the problem with voice assistants is not their price, but their form. Most of these voice assistants use a smartphone as hardware, so their cost is almost zero, others use smart speakers in which the presence of a virtual assistant is more an addition than a main element. In both cases the problems are the same, little to nonphysical interaction and an environment too closed to investigate.
 
+![imagen](https://user-images.githubusercontent.com/60138802/189621069-bec06484-80c7-4702-a072-dbf66b99a9c2.png)
+
+_Google nest mini voice assistant_
+
+
 ## Work structure
 
 This document will be divided into 4 main blocks which in turn will be divided into subsections to give information as clearly as possible. These blocks will be:
@@ -96,6 +101,10 @@ This document will be divided into 4 main blocks which in turn will be divided i
 ## Objectives
 
 The main goal of this work is to recreate a version of the Reachy robot with limited capabilities and an affordable budget. The possible alternatives for the motors will be investigated, as well as the controllers and the rest of the parts. To make the project affordable, a Raspberry pi 4 with 4 gigabytes of RAM will be used as a processor, with Ubuntu as the operating system and the ROS middleware, both open sources.
+![imagen](https://user-images.githubusercontent.com/60138802/189621175-9bfd8598-e290-4b39-b1de-1d3bb98bb16a.png)
+
+_Complete Reachy robot_
+
 
 The project will recreate Reachy's neck and head, both simplified but with similar functionalities. This robot must be able to obey a person's commands and hold a conversation with them, moving to look at them when they speak and responding physically and verbally.
 
@@ -110,6 +119,11 @@ This development model is characterized by showing the client the software in di
 3. Development phase.
 4. Testing and evaluation phase.
 5. Launch phase.
+
+![imagen](https://user-images.githubusercontent.com/60138802/189621262-3816af0a-4fa2-4d20-b410-9f36163e26c8.png)
+
+_Schematic representation of development by stages_
+
 
 ## Work plan
 
@@ -197,6 +211,10 @@ To integrate this API into ROS, the implementation of Inteligent Robotics Lab fo
 
 The _node Reachy\_speech_ publishes to the _action_ node whatever action has been requested by voice.
 
+![imagen](https://user-images.githubusercontent.com/60138802/189621417-51377004-e4d0-4765-a92d-447642a268f8.png)
+
+_Diagram of operation of DialogFlow_
+
 The phrases to interact with Reachy may vary slightly and you can still interact correctly with it. For example, to ask him to follow you, you can use phrases such as: _Follow me, Can you follow me?_ o _Follow a person_.
 
 ## Artificial vision
@@ -206,6 +224,10 @@ ALogitech webcam model brio ultra-HD pro with a resolution of 4k and with USB co
 Initially, when using ROS2, the driver implemented in ros-drivers was going to be used, but after changing versions, the official ROS implementation was used.
 
 Visual detection is done using two nodes, one that captures the images from the camera and publishes them, called _usb\_cam camera\_publisher_ and another one, _usb\_cam camera\_subscriber,_ which subscribes to these images and the topic _/action_. In this way _camera\_subscriber_ receives the information of what to do, analyzes the images and using a map of 9 sectors, with 3 columns on the X axis and 3 rows on the Y axis, detects in which the objective to follow is located and communicates it using a _MotorMsg_ message published the topic _/motor\_msg._ This message will then be read to the motor controller and contains 5 elements. Dependingon the message you receive from the dialog, this process may:
+
+![imagen](https://user-images.githubusercontent.com/60138802/189621530-74c69777-c4d6-4be7-9950-fb7b0556077f.png)
+
+_Sector division visualization and face recognition_
 
 ### Follow cubes
 
