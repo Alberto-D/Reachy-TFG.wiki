@@ -1,3 +1,6 @@
+
+![imagen](https://user-images.githubusercontent.com/60138802/189619619-2a576bf7-7fe8-49ea-87a1-39686cf2e165.png)
+
 **TRABAJO FIN DE GRADO**
 
 **CONSTRUCCIÓN Y DESPLIEGUE DEL ROBOT REACHY SIMPLIFICADO**
