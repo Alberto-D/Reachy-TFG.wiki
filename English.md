@@ -282,11 +282,20 @@ Unlike neck motors which use 12 volts, antenna servo motors require only 7 volts
 
 Unfortunately, after trying to use a voltage regulator, a variable resistor, and a voltage divider circuit, it has not been possible to move the antenna motors, so Dynamixel AX12 motors available in the laboratory have been used. Due to the larger size of these motors compared to the XL-320, the Reachy head has had to be modified to make it possible to hold these motors and the movement of the antennas.
 
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/5C3LvWXiNrA/0.jpg)](https://www.youtube.com/watch?v=5C3LvWXiNrA)
+
+_Video demonstration of movement_
+
 ## 3D Printing
 
 Despite starting from the basis of the Reachy model created by Pollen robotics, it has been necessary to make modifications due to the simplification of the project.
 
 For the 3D printing of the parts, the Sigma D25 model printer of the company BCN3D has been used accompanied by a spiral development. This development consists, in this case, in printing small pieces to check if they fit, and after this, modify them if necessary to print larger and larger pieces once it is certain that the tolerances are correct. Several iterations of each piece have been produced, but only the final ones have been included in the document.
+
+![imagen](https://user-images.githubusercontent.com/60138802/189622993-bb357c9c-5c23-4874-a708-b8ec47ba3e88.png)
+
+_Complete piece (left) and first printed part (right)_
+
 
 For the modification and creation of parts, Blender and FreeCAD have been used, both free of charge. The pieces that have been printed for this project can be divided into:
 
@@ -294,16 +303,37 @@ For the modification and creation of parts, Blender and FreeCAD have been used, 
 
 In this case, instead of using magnets and bearings to attach the antennas to the head, a 3D modeled piece will be used to create a fixed connection between the motors and the piece wich holds the antenna.
 
+![imagen](https://user-images.githubusercontent.com/60138802/189623080-e3457508-0d95-4749-a18f-618494f228cb.png)
+
+_First two iterations of the piece (left) and the piece holding the antenna (right)_
+
 It has also been necessary to modify the interface that connects the motor to the antenna to adapt it to the AX-12 motors.
 
 ### Face
 
 Reachy's original face is created to hold two cameras which act as eyes, antenna motors and a processing system. In this case, a single camera has been used, so the front of the head has been modified to use the appropriate webcam.
 
+![imagen](https://user-images.githubusercontent.com/60138802/189623166-0ba828fa-fd05-45c7-b1f1-b8469693dbc0.png)
+
+_Different prototypes of Reachy's face_
+
 After modifying the front, the interior has also been retouched to eliminate the existing camera mounts, and to add a support for the used webcam.
 
+![imagen](https://user-images.githubusercontent.com/60138802/189623261-236ca455-c2f6-4f1c-b78d-54a5b0a6a739.png)
+
+_Back of the face modified for single camera use_
+
+![imagen](https://user-images.githubusercontent.com/60138802/189623342-c0568bf1-ab53-48e4-a53b-bd0e53671a0a.png)
+
+_Modified front part of Reachys head_
 
 The rear of the head has also been modified to use the Dynamixel AX-12 motors, eliminating the motor mounts, as the Dynamixel AX12 can be screwed directly to the piece. In turn, the holes in the antennas and their supports have been modified to allow movement after changing the position of the motors.
+
+![imagen](https://user-images.githubusercontent.com/60138802/189623521-dd825098-c19a-48dc-b855-473911532be6.png)
+![imagen](https://user-images.githubusercontent.com/60138802/189623546-d074ed76-3858-44e4-9621-9ea67993906b.png)
+
+_Modeled and printed back of the head_
+
 
 ### Neck
 
@@ -311,10 +341,22 @@ Reachy's original neck uses a mechanism created by Pollen robotics called Orbita
 
 To simplify this mechanism a system with two motors and two simple joints has been used, one at the base of the neck is a motor, which rotates from side to side, and one mounted in the first motor that moves from top to bottom and on which is the rest of the head rests, thus allowing the head of our simplified Reachy to move in two directions, allowing him to follow an object wich moves in front of it.
 
+![imagen](https://user-images.githubusercontent.com/60138802/189623660-1c44fd9c-02e0-434f-91ed-6e5617bdc067.png)
+
+_Orbit joint (left) and modified neck (right)_
+
 
 The neck which connects with the head has also been adapted, thus allowing the connection of the motors to the head to be printed in one piece.
 
+![imagen](https://user-images.githubusercontent.com/60138802/189624507-f9c89fa6-b7f9-476b-91aa-a84f5532d972.png)
+
+_Modified (blue) and original (white) connection_
+
 After designing all the parts, a simulation of the Reachy robot can see in Blender, and once all the parts are printed, and once all the parts have been printed and assembled the complete of the robot can be shown.
+
+![imagen](https://user-images.githubusercontent.com/60138802/189624627-d4c9ffb0-91b7-4feb-8356-6f23e48b15b7.png)
+
+_Complete Reachy structure in Blender_
 
 ## Reachy Implementation
 
