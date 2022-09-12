@@ -34,10 +34,9 @@ The Oxford Dictionary defines robotics as the technique used in the design and c
 
 Despite this, the term robot has evolved since its creation, going from being used in industrial facilities to encompassing everything from communication assistants to humanoid machines capable of moving and interacting with their environment better than most people.
 
-https://www.youtube.com/watch?v=tF4DML7FIWk
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/tF4DML7FIWk/0.jpg)](https://www.youtube.com/watch?v=tF4DML7FIWk)
 
-Video demonstration of movement of the Atlas robot
+Video demonstration of movement of the Atlas robot.
 
 At present, we are living through the rise of domestic robots. In contrast to industrial ones, these robots are lighter, smaller, and less powerful, allowing them to share space with people without posing a danger to them. Within these domestic robots we find those that help in domestic tasks such as automatic vacuum cleaners, which use a map of the house to clean as efficiently as possible, or robots that dose pet food and entertain them to make their day to day more bearable. Also included in domestic robots are those that communicate directly with people, such as voice assistants or educational robots. The latter, which exist to interact with humans in the most natural way possible, are known as social robots.
 
@@ -59,6 +58,11 @@ It can also be used as an educational tool at different levels, as it can be pro
 
 Despite its fame, the Pepper robot ceased production in 2021 due to its low sales and high cost ($44,000).
 
+![imagen](https://user-images.githubusercontent.com/60138802/189620752-42455302-3b3a-4eae-82a2-9747564addcf.png)
+
+Image of the Pepper robot.
+
+
 ### Nao
 
 NAO was the first _robot_ created by _SoftBank_ _Robotic_ in 2004, and updated in the years 2006, 2011, 2012, 2014 and 2018. This humanoid robot has been used in various fields, from education (thanks to the ease of use provided by visual programming methods such as NaoQi), to nursing homes, where the humanoid robot was used to entertain residents.
@@ -68,6 +72,9 @@ In 2007 this robot replaced Aibo, Sony's robot dog as a standard platform for th
 It has also been used in nursing homes and hospitals to help children with autism since, due to its shape and interactivity, it allows patients who are not able to communicate with people.
 
 Despite having been created in part as an educational robot, its price excludes it from most of the centers in which it could be used, so it is relegated to its use in universities or private centers.
+
+![imagen](https://user-images.githubusercontent.com/60138802/189620817-199575e4-b36f-4173-aaa1-00a3fa7de635.png)
+Image of the Nao robot
 
 ### Voice assistants
 
