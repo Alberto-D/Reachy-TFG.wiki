@@ -101,6 +101,7 @@ This document will be divided into 4 main blocks which in turn will be divided i
 ## Objectives
 
 The main goal of this work is to recreate a version of the Reachy robot with limited capabilities and an affordable budget. The possible alternatives for the motors will be investigated, as well as the controllers and the rest of the parts. To make the project affordable, a Raspberry pi 4 with 4 gigabytes of RAM will be used as a processor, with Ubuntu as the operating system and the ROS middleware, both open sources.
+
 ![imagen](https://user-images.githubusercontent.com/60138802/189621175-9bfd8598-e290-4b39-b1de-1d3bb98bb16a.png)
 
 _Complete Reachy robot_
@@ -238,6 +239,19 @@ After performing the color filter, the contours are detected and filtered to eli
 By default, a person will be followed if asked to just follow something. Activating the "follow cube mode" without specifying a color will follow the green cube. After this, if you ask, for example, to follow the red cube, follow a person, and finally follow a cube without specifying the color, it will follow the last color that has been requested, in this case the red cube.
 
 In case of using the "tracking mode", if Reachy does not find any target, he can be told if the target is on his right or left.
+
+![imagen](https://user-images.githubusercontent.com/60138802/189621806-d7e20c6d-d551-40e9-a928-46966e4ff548.png)
+
+_Image with yellow cube detected (left) and color filter (right)_
+
+![imagen](https://user-images.githubusercontent.com/60138802/189621890-d7de27fa-497a-4df0-8ba3-616e18015c49.png)
+
+_Image with blue cube detected (left) and color filter (right)_
+
+
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/KngwEZfFcAk/0.jpg)](https://www.youtube.com/watch?v=KngwEZfFcAk)
+
+_Video demonstration of color filter_
 
 ## Movement
 
