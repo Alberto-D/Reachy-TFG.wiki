@@ -14,89 +14,11 @@ Tutor: José Miguel Guerrero Hernández
 
 Academic course 2021/2022
 
-# Index
-
-[Index 3](#_Toc113525911)
-
-[Summary 5](#_Toc113525912)
-
-[Introduction 6](#_Toc113525913)
-
-[Robotics: General Introduction to Robotics 6](#_Toc113525914)
-
-[Social robotics: What it is and what it is used for 7](#_Toc113525915)
-
-[Social robots 7](#_Toc113525916)
-
-[Pepper 7](#_Toc113525917)
-
-[Nao 8](#_Toc113525918)
-
-[Voice assistants 9](#_Toc113525919)
-
-[Work structure 10](#_Toc113525920)
-
-[Objectives and methodology 11](#_Toc113525921)
-
-[Objectives 11](#_Toc113525922)
-
-[Methodology 12](#_Toc113525923)
-
-[Work plan 13](#_Toc113525924)
-
-[Choice of software 13](#_Toc113525925)
-
-[Machine vision. 13](#_Toc113525926)
-
-[Communication 14](#_Toc113525927)
-
-[Movement 14](#_Toc113525928)
-
-[3D Printing 14](#_Toc113525929)
-
-[Coordination of behaviors 15](#_Toc113525930)
-
-[Description of the work 15](#_Toc113525931)
-
-[Operating system 16](#_Toc113525932)
-
-[ROS 16](#_Toc113525933)
-
-[Dialogue 18](#_Toc113525934)
-
-[Artificial vision 19](#_Toc113525935)
-
-[Follow cubes 20](#_Toc113525936)
-
-[Movement 22](#_Toc113525937)
-
-[Neck movement 23](#_Toc113525938)
-
-[Antenna movement 24](#_Toc113525939)
-
-[3D Printing 25](#_Toc113525940)
-
-[Antenna support 25](#_Toc113525941)
-
-[Face 26](#_Toc113525942)
-
-[Neck 28](#_Toc113525943)
-
-[Reachy Implementation 31](#_Toc113525944)
-
-[User Manual 32](#_Toc113525945)
-
-[Conclusions and future work 33](#_Toc113525946)
-
-[Bibliography 35](#_Toc113525947)
-
 ## Summary
 
 Since the first appearance of the term "robot" in _Rossum's Universal Robots,_ humans have dream of interactions between them and machines. Throughout history, a multitude of humanoid robots have been created, allowing comfortable interaction with people, from Joseph Barnett's precarious Elektro to the innovative Sophia, created by the company Hanson Robotics.
 
-This
-# 1
- project aims to create a simplified version of the Reachy robot, a humanoid open source robot created by the company Pollen Robotics precisely to interact with people. This version will use ROS (_Robot Operating System_) to control the functions and a Raspberry Pi as a processor, so its cost will be much lower than that of the original project.
+This project aims to create a simplified version of the Reachy robot, a humanoid open source robot created by the company Pollen Robotics precisely to interact with people. This version will use ROS (_Robot Operating System_) to control the functions and a Raspberry Pi as a processor, so its cost will be much lower than that of the original project.
 
 This project is based on three main (or essential) parts: movement, vision and human machine interaction, which will be developed separately to and the joined, obtaining a robot that can perform the three tasks in a coordinated way.
 
@@ -135,38 +57,22 @@ Thanks to his speaking ability he can give lectures or classes in up to 15 langu
 It can also be used as an educational tool at different levels, as it can be programmed using Choregraphe (a programming language which uses blocks, and is very simple and intuitive), Python or C++ (classic and more powerful text-based programming languages).
 
 Despite its fame, the Pepper robot ceased production in 2021 due to its low sales and high cost ($44,000).
-# 2
-
-![](RackMultipart20220912-1-7rnu86_html_68c270a50ad23c08.jpg)
-
-2_Image of the Pepper robot._
 
 ### Nao
 
-NAO was the first _robot_ created by _SoftBank_ _Robotic_
-_# 3_ _in 2004, and updated in the years 2006, 2011, 2012, 2014 and 2018_. This humanoid robot has been used in various fields, from education (thanks to the ease of use provided by visual programming methods such as NaoQi), to nursing homes, where the humanoid robot was used to entertain residents.
+NAO was the first _robot_ created by _SoftBank_ _Robotic_ in 2004, and updated in the years 2006, 2011, 2012, 2014 and 2018. This humanoid robot has been used in various fields, from education (thanks to the ease of use provided by visual programming methods such as NaoQi), to nursing homes, where the humanoid robot was used to entertain residents.
 
 In 2007 this robot replaced Aibo, Sony's robot dog as a standard platform for the Robocup, a project founded in 1997 to promote research on artificial intelligence using competitions between autonomous robots. In this competition, 6 of these robots are used in two teams to play football matches autonomously.
-# 4
 
 It has also been used in nursing homes and hospitals to help children with autism since, due to its shape and interactivity, it allows patients who are not able to communicate with people.
-
-![](RackMultipart20220912-1-7rnu86_html_1b705aa134937078.png)
-
-3_Image of the Nao robot._
 
 Despite having been created in part as an educational robot, its price excludes it from most of the centers in which it could be used, so it is relegated to its use in universities or private centers.
 
 ### Voice assistants
 
 Sticking to the definition, there is one more type of social robots: voice assistants. They are software programs based on artificial intelligence capable of recognizing spoken language and responding to voice commands to execute a series of tasks such as controlling lights, answering questions, making lists, etc. so that they allow users to interact with different platforms and hardware through voice.
-# 5
 
 Unlike the rest of the social robots, the problem with voice assistants is not their price, but their form. Most of these voice assistants use a smartphone as hardware, so their cost is almost zero, others use smart speakers in which the presence of a virtual assistant is more an addition than a main element. In both cases the problems are the same, little to nonphysical interaction and an environment too closed to investigate.
-
-![](RackMultipart20220912-1-7rnu86_html_a55a204ee364a488.png)
-
-4_Google nest mini voice assistant_
 
 ## Work structure
 
@@ -182,17 +88,11 @@ This document will be divided into 4 main blocks which in turn will be divided i
 
 The main goal of this work is to recreate a version of the Reachy robot with limited capabilities and an affordable budget. The possible alternatives for the motors will be investigated, as well as the controllers and the rest of the parts. To make the project affordable, a Raspberry pi 4 with 4 gigabytes of RAM will be used as a processor, with Ubuntu as the operating system and the ROS middleware, both open sources.
 
-![](RackMultipart20220912-1-7rnu86_html_68f8bb72a4f9aa77.png)
-
-5_Complete Reachy robot._
-
 The project will recreate Reachy's neck and head, both simplified but with similar functionalities. This robot must be able to obey a person's commands and hold a conversation with them, moving to look at them when they speak and responding physically and verbally.
 
 ## Methodology
 
-To carry out this work, staged development
-# 6
-(Mena, González, & Galván, 1999) will be used, a model generally used in software engineering but in this case will also be applied to hardware, such as in 3D printing
+To carry out this work, staged development (Mena, González, & Galván, 1999) will be used, a model generally used in software engineering but in this case will also be applied to hardware, such as in 3D printing
 
 This development model is characterized by showing the client the software in different successive stages of development, and consists of five phases:
 
@@ -201,10 +101,6 @@ This development model is characterized by showing the client the software in di
 3. Development phase.
 4. Testing and evaluation phase.
 5. Launch phase.
-
-![](RackMultipart20220912-1-7rnu86_html_ada719d0fe2cd471.png)
-
-6_Schematic representation of development by stages._
 
 ## Work plan
 
@@ -268,9 +164,7 @@ At the beginning of the project, the plan was to use the latest versions of the 
 
 ### ROS
 
-ROS or
-# 7
-_Robot Operating System_ is an open-source middleware formed by a set of software libraries and tools that help create robotic applications. From controllers to state-of-the-art algorithms and powerful development tools, ROS contains everything needed to create robotics projects. It is currently divided into 2 branches: ROS and ROS 2, which develop in parallel in different distributions.
+ROS or Robot Operating System is an open-source middleware formed by a set of software libraries and tools that help create robotic applications. From controllers to state-of-the-art algorithms and powerful development tools, ROS contains everything needed to create robotics projects. It is currently divided into 2 branches: ROS and ROS 2, which develop in parallel in different distributions.
 
 ROS works using processes called **nodes**. Each node performs a different task: for example, one node could read the computer's time of day, while another could receive the time and communicate it by voice. To allow asynchronous communication between nodes, topics are used, channels in which the nodes **publish** information if their purpose is to give information to others, or to those who **subscribe** if they are going to read certain information and process it, these _topics_ have names like _/time_ or _/sector_, which are used to identify them, subscribe, and publish in them. Each node can be at the same time a subscriber of one or more nodes and a publisher to one or more nodes, and they can use different messages: such as _int64_ if you only want to publish a number, or _string_ if you want to publish a phrase or messages of your own with several parameters for more specific uses.
 
@@ -296,10 +190,6 @@ To integrate this API into ROS, the implementation of Inteligent Robotics Lab fo
 
 The _node Reachy\_speech_ publishes to the _action_ node whatever action has been requested by voice.
 
-![](RackMultipart20220912-1-7rnu86_html_443be1fc580e679.png)
-
-7_Diagram of operation of DialogFlow._
-
 The phrases to interact with Reachy may vary slightly and you can still interact correctly with it. For example, to ask him to follow you, you can use phrases such as: _Follow me, Can you follow me?_ o _Follow a person_.
 
 ## Artificial vision
@@ -309,10 +199,6 @@ ALogitech webcam model brio ultra-HD pro with a resolution of 4k and with USB co
 Initially, when using ROS2, the driver implemented in ros-drivers was going to be used, but after changing versions, the official ROS implementation was used.
 
 Visual detection is done using two nodes, one that captures the images from the camera and publishes them, called _usb\_cam camera\_publisher_ and another one, _usb\_cam camera\_subscriber,_ which subscribes to these images and the topic _/action_. In this way _camera\_subscriber_ receives the information of what to do, analyzes the images and using a map of 9 sectors, with 3 columns on the X axis and 3 rows on the Y axis, detects in which the objective to follow is located and communicates it using a _MotorMsg_ message published the topic _/motor\_msg._ This message will then be read to the motor controller and contains 5 elements. Dependingon the message you receive from the dialog, this process may:
-
-![](RackMultipart20220912-1-7rnu86_html_ae2d55f68fe4c98c.png)
-
-8_Sector division visualization and face recognition._
 
 ### Follow cubes
 
@@ -324,31 +210,13 @@ By default, a person will be followed if asked to just follow something. Activat
 
 In case of using the "tracking mode", if Reachy does not find any target, he can be told if the target is on his right or left.
 
-![](RackMultipart20220912-1-7rnu86_html_801ac5119b2d2443.png)
-
-9_Image with yellow cube detected (left) and color filter (right)_
-
-![](RackMultipart20220912-1-7rnu86_html_c5ef3704c104505c.png)
-
-10_Image with blue cube detected (left) and color filter (right)_
-
-[![](RackMultipart20220912-1-7rnu86_html_fd8cdd7d2422bc4e.jpg)](https://www.youtube.com/embed/KngwEZfFcAk?feature=oembed)
-
-11_Video demonstration of color filter_
-
 ## Movement
 
 To allow the robot to move, two types of motors have been used: two Dynamixel AX18-A servo motors (analogous to the AX12 model of the same company, but more modern) for neck movement, and two Dynamixel XL-320 for the movement of the antennas.
 
-![Shape1](RackMultipart20220912-1-7rnu86_html_d53fb78c5c5198d8.gif)
-
-12_Dynamixel AX18 (left) y XL-320 (right))._
-
 These servo motors work using 3 pins: Voltage, ground, and a data pin, which uses a Duplex Serial asynchronous communication, so an external controller will be needed to translate the data. In this case, the U2D2 adapter and its PCB set have been used, along with a 12-volt, 5-amp power supply.
 
-To control the engines using ROS we will use the implementation of Dynamixel and a program that is in
-# 9
-[_dynamixel\_sdk\_examples_](https://github.com/Alberto-D/Reachy-TFG/tree/master/Code/DynamixelSDK/ros/dynamixel_sdk_examples) _motor\_controller_ which subscribes to the topic _/motor\_msg_. In this way the program reads the messages of the topic that tell you where to move, regardless of whether you are following a person or a cube.
+To control the engines using ROS we will use the implementation of Dynamixel and a program that is in [_dynamixel\_sdk\_examples_](https://github.com/Alberto-D/Reachy-TFG/tree/master/Code/DynamixelSDK/ros/dynamixel_sdk_examples) _motor\_controller_ which subscribes to the topic _/motor\_msg_. In this way the program reads the messages of the topic that tell you where to move, regardless of whether you are following a person or a cube.
 
 The Dynamixel Wizard 2.0 application has also been used to configure the identifier and speed of movement of the motors, limiting it to prevent speeding from damaging the robot's neck due to the inertia produced by the weight of the head.
 
@@ -365,19 +233,11 @@ For tracking, the program takes the current position of both motors. If the targ
 
 For the rest of the actions, the field ischecked _motor\_action_and depending on the message, different actions are taken. For example, if the action is to deny, the engine with ID 1 moves to one side and to the other to simulate that it is shaking its head, if the message is to nod the engine with ID 2 moves up and down.
 
-![Shape2](RackMultipart20220912-1-7rnu86_html_f79e89e4b3a975c4.gif)
-
-13_Prototype of the head to test the tracking._
-
 ### Antenna movement
 
 Unlike neck motors which use 12 volts, antenna servo motors require only 7 volts, so various ways have been tried to adapt the motor controller to be able to use both models.
 
 Unfortunately, after trying to use a voltage regulator, a variable resistor, and a voltage divider circuit, it has not been possible to move the antenna motors, so Dynamixel AX12 motors available in the laboratory have been used. Due to the larger size of these motors compared to the XL-320, the Reachy head has had to be modified to make it possible to hold these motors and the movement of the antennas.
-
-[![](RackMultipart20220912-1-7rnu86_html_1b641798f6beaa27.jpg)](https://www.youtube.com/embed/5C3LvWXiNrA?feature=oembed)
-
-14_Video demonstration of movement_
 
 ## 3D Printing
 
@@ -385,53 +245,22 @@ Despite starting from the basis of the Reachy model created by Pollen robotics, 
 
 For the 3D printing of the parts, the Sigma D25 model printer of the company BCN3D has been used accompanied by a spiral development. This development consists, in this case, in printing small pieces to check if they fit, and after this, modify them if necessary to print larger and larger pieces once it is certain that the tolerances are correct. Several iterations of each piece have been produced, but only the final ones have been included in the document.
 
-![Shape4](RackMultipart20220912-1-7rnu86_html_db501675253280fd.gif)
-
-16_Complete piece (left) and first printed part (right)._
-
 For the modification and creation of parts, Blender and FreeCAD have been used, both free of charge. The pieces that have been printed for this project can be divided into:
 
 ### Antenna support
 
 In this case, instead of using magnets and bearings to attach the antennas to the head, a 3D modeled piece will be used to create a fixed connection between the motors and the piece wich holds the antenna.
 
-![](RackMultipart20220912-1-7rnu86_html_6f4037c26e7003b5.jpg)
-
-16_First two iterations of the piece (left) and the piece holding the antenna (right)._
-
 It has also been necessary to modify the interface that connects the motor to the antenna to adapt it to the AX-12 motors.
-
-![](RackMultipart20220912-1-7rnu86_html_aeddf9048939accc.jpg)
-
-17_Final motor-antenna interface._
 
 ### Face
 
 Reachy's original face is created to hold two cameras which act as eyes, antenna motors and a processing system. In this case, a single camera has been used, so the front of the head has been modified to use the appropriate webcam.
 
-![Shape6](RackMultipart20220912-1-7rnu86_html_7ec0d89a4c7d4936.gif)
-
-19_Different prototypes of Reachy's face._
-
 After modifying the front, the interior has also been retouched to eliminate the existing camera mounts, and to add a support for the used webcam.
 
-![](RackMultipart20220912-1-7rnu86_html_b1df2eee3f613c98.png)
-
-19_Back of the face modified for single camera use._
-
-![Shape8](RackMultipart20220912-1-7rnu86_html_7312dc1a894f349d.gif)
-
-21_Parte delantera de la cabeza de Reachy impresa en 3D_
 
 The rear of the head has also been modified to use the Dynamixel AX-12 motors, eliminating the motor mounts, as the Dynamixel AX12 can be screwed directly to the piece. In turn, the holes in the antennas and their supports have been modified to allow movement after changing the position of the motors.
-
-![](RackMultipart20220912-1-7rnu86_html_dc3c85941666163e.png)
-
-21_Modeled back of the head._
-
-![](RackMultipart20220912-1-7rnu86_html_b0a45edb3aa45433.jpg)
-
-22_Rear part of the head printed with motors_
 
 ### Neck
 
@@ -439,33 +268,10 @@ Reachy's original neck uses a mechanism created by Pollen robotics called Orbita
 
 To simplify this mechanism a system with two motors and two simple joints has been used, one at the base of the neck is a motor, which rotates from side to side, and one mounted in the first motor that moves from top to bottom and on which is the rest of the head rests, thus allowing the head of our simplified Reachy to move in two directions, allowing him to follow an object wich moves in front of it.
 
-![Shape9](RackMultipart20220912-1-7rnu86_html_f078e52de51f00e1.gif)
-
-23_Orbit joint (left) and modified neck (right)._
-
-![](RackMultipart20220912-1-7rnu86_html_c16b5b4566260042.jpg)
-
-24_Printed modified neck_
 
 The neck which connects with the head has also been adapted, thus allowing the connection of the motors to the head to be printed in one piece.
 
-![Shape11](RackMultipart20220912-1-7rnu86_html_70e6bd345abc76be.gif)
-
-26_Modified (blue) and original (white) connection._
-
-![Shape13](RackMultipart20220912-1-7rnu86_html_5a003362b4dcf644.gif)
-
-27_Printed modified head and neck connection_
-
 After designing all the parts, a simulation of the Reachy robot can see in Blender, and once all the parts are printed, and once all the parts have been printed and assembled the complete of the robot can be shown.
-
-![](RackMultipart20220912-1-7rnu86_html_b179bc7a1ffe3be4.png)
-
-27_Complete Reachy structure in Blender._
-
-![](RackMultipart20220912-1-7rnu86_html_df568656cbe46e93.jpg)
-
-28_Printed and assembled Reachy_
 
 ## Reachy Implementation
 
@@ -525,7 +331,7 @@ This work has required a multitude of skills both learned in the race and learne
 
 I have also learned doing this project, that the hardware is not as easy as it seems, it requires a lot of information to be able to assemble a robot that works, which motor models are compatible with which controllers, the power needed to perform certain actions and how these limit the rest of the robot, or to look for information and check that it is not only reliable but that it is updated and functional with the necessary versions of others.
 
-[https://github.com/Alberto-D/Reachy-TFG](https://github.com/Alberto-D/Reachy-TFG)
+
 
 ## Bibliography
 
