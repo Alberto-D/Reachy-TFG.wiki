@@ -26,14 +26,15 @@ As a result of this work, a functional robot manufactured from scratch has been 
 
 In conclusion, despite the problems caused by the incompatibility of the hardware, a robot has been created with a high autonomy, modular and that can be easily modified, either to add or eliminate functionalities.
 
-## Introduction
+# Introduction
 
 ## Robotics: General Introduction to Robotics
 
 The Oxford Dictionary defines robotics as the technique used in the design and construction of robots and apparatus that perform operations or jobs, usually in industrial facilities and replacing human labor.
 
 Despite this, the term robot has evolved since its creation, going from being used in industrial facilities to encompassing everything from communication assistants to humanoid machines capable of moving and interacting with their environment better than most people.
-
+https://www.youtube.com/watch?v=tF4DML7FIWk
+    Video demonstration of movement of the Atlas robot
 
 At present, we are living through the rise of domestic robots. In contrast to industrial ones, these robots are lighter, smaller, and less powerful, allowing them to share space with people without posing a danger to them. Within these domestic robots we find those that help in domestic tasks such as automatic vacuum cleaners, which use a map of the house to clean as efficiently as possible, or robots that dose pet food and entertain them to make their day to day more bearable. Also included in domestic robots are those that communicate directly with people, such as voice assistants or educational robots. The latter, which exist to interact with humans in the most natural way possible, are known as social robots.
 
