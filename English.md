@@ -1,4 +1,4 @@
-![](RackMultipart20220912-1-7rnu86_html_65294a5f238d18e5.png)
+![imagen](https://user-images.githubusercontent.com/60138802/189619928-14a8e783-3dc6-41cf-b71a-656b9a6f0be9.png)
 
 ESCUELA TÉCNICA SUPERIOR DE INGENIERÍA DE TELECOMUNICACIÓN
 
