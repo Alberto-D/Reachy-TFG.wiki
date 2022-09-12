@@ -34,9 +34,6 @@ The Oxford Dictionary defines robotics as the technique used in the design and c
 
 Despite this, the term robot has evolved since its creation, going from being used in industrial facilities to encompassing everything from communication assistants to humanoid machines capable of moving and interacting with their environment better than most people.
 
-[![](RackMultipart20220912-1-7rnu86_html_a838a49cc5df27c2.jpg)](https://www.youtube.com/embed/tF4DML7FIWk?feature=oembed)
-
-1_Video demonstration of movement of the Atlas robot_
 
 At present, we are living through the rise of domestic robots. In contrast to industrial ones, these robots are lighter, smaller, and less powerful, allowing them to share space with people without posing a danger to them. Within these domestic robots we find those that help in domestic tasks such as automatic vacuum cleaners, which use a map of the house to clean as efficiently as possible, or robots that dose pet food and entertain them to make their day to day more bearable. Also included in domestic robots are those that communicate directly with people, such as voice assistants or educational robots. The latter, which exist to interact with humans in the most natural way possible, are known as social robots.
 
