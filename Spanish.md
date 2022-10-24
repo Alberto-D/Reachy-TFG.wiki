@@ -62,7 +62,7 @@ También puede usarse como herramienta educativa a diferentes niveles, pues se p
 
 A pesar de su fama, el robot Pepper cesó su fabricación (Infobae, 2021) en el año 2021 debido a sus bajas ventas y su alto coste (44000$).
 
-![](RackMultipart20221024-1-oytz_html_68c270a50ad23c08.jpg)
+![imagen](https://user-images.githubusercontent.com/60138802/197551919-76cce01e-1071-4f6b-9d0e-be2081a8ebb8.png)
 
 _Figura 2 Imagen del robot Pepper._
 
@@ -70,14 +70,11 @@ _Figura 2 Imagen del robot Pepper._
 
 NAO fue el primer _robot_ creado por _SoftBank__Robotic_ (Revista de robots, 2020)_en el año 2004,_ _y actualizado en los años 2006, 2011, 2012 2014 y 2018_. Este robot humanoide se ha usado en diversos ámbitos, desde la educación (gracias a la facilidad de programarlo usando métodos visuales como NaoQi), hasta en residencias de ancianos, donde el robot humanoide se usaba para entretener y dar compañía a los residentes.
 
-Este robot sustituyo
-
-# 2
- en 2007 a Aibo, el perro robot de Sony como plataforma estándar para la Robocup, un proyecto fundado en 1997 para promover la investigación sobre inteligencia artificial usando competiciones entre robots autónomos. En esta competición se usan 6 de estos robots en dos equipos para jugar partidos futbol de forma autónoma.
+Este robot sustituyo en 2007 a Aibo, el perro robot de Sony como plataforma estándar para la Robocup, un proyecto fundado en 1997 para promover la investigación sobre inteligencia artificial usando competiciones entre robots autónomos. En esta competición se usan 6 de estos robots en dos equipos para jugar partidos futbol de forma autónoma.
 
 También se ha usado en residencias de ancianos y hospitales para ayudar a niños con autismo ya que, debido a su forma y su interactividad, permite comunicarse a pacientes que no son capaces de hacerlo con personas.
 
-![Shape2](RackMultipart20221024-1-oytz_html_dfb4b11fe8029c35.gif)
+![imagen](https://user-images.githubusercontent.com/60138802/197551977-c5e1ab72-bef2-4095-9438-967959688f59.png)
 
 _Figura 3 Imagen del robot Nao (izq.) y el robot Aibo (der.)._
 
@@ -93,7 +90,7 @@ Ajustándose a la definición, existen también otro tipo de robots sociales: lo
 
 Al contrario que el resto de los robots sociales, el problema de los asistentes de voz no es su precio, sino su forma. La mayoría de estos asistentes de voz utilizan un smartphone como hardware, por lo que su coste es casi nulo, y otros utilizan altavoces inteligentes en los que la presencia de un asistente virtual es más un añadido que un elemento principal. En ambos casos los problemas son el mismo, una forma poco o nada interactiva y un entorno demasiado cerrado como para investigar.
 
-![](RackMultipart20221024-1-oytz_html_a55a204ee364a488.png)
+![imagen](https://user-images.githubusercontent.com/60138802/197552019-8c59e04c-2d20-475a-b3c1-fb298df328ae.png)
 
 _Figura 4 Asistente de voz Google nest mini._
 
@@ -111,7 +108,7 @@ Este documento se dividirá en 4 bloques principales que a su vez se dividirán 
 
 El objetivo principal de este trabajo es recrear una primera versión del robot Reachy con capacidades limitadas y un presupuesto asequible. Para ello se investigarán las posibles alternativas para los motores, así como los controladores y el resto de las piezas. Para que el proyecto sea realmente asequible, se usará como procesador una Raspberry pi 4 con 4 gigas de RAM, con Ubuntu como sistema operativo y el middleware ROS, ambos de acceso libre.
 
-![](RackMultipart20221024-1-oytz_html_68f8bb72a4f9aa77.png)
+![imagen](https://user-images.githubusercontent.com/60138802/197552075-29589e9a-52e5-41d3-be63-43d639960204.png)
 
 _Figura 5 Robot Reachy completo._
 
@@ -129,7 +126,7 @@ Este modelo de desarrollo se caracteriza por mostrar al cliente el software en d
 - Fase de pruebas y evaluación.
 - Fase de lanzamiento.
 
-![](RackMultipart20221024-1-oytz_html_ada719d0fe2cd471.png)
+![imagen](https://user-images.githubusercontent.com/60138802/197552127-91ce2a8d-c414-48bb-a362-179032529aad.png)
 
 _Figura 6 Representación esquemática del desarrollo por etapas.(Mena, González, & Galván, 1999)_
 
@@ -217,10 +214,7 @@ Al comenzar el proyecto se pensaba usar las últimas versiones de los programas 
 
 ### 3.1.1 ROS
 
-ROS
-
-# 3
- o _Robot Operating System_ es un middleware de código abierto formado por un conjunto de bibliotecas de software y herramientas que ayudan a crear aplicaciones robóticas. Desde controladores hasta algoritmos de última generación y con potentes herramientas de desarrollo, ROS contiene todo lo necesario para crear proyectos de robótica. Actualmente se divide en 2 ramas: ROS y ROS 2, que se desarrollan de forma paralela en diferentes distribuciones.
+ROS o _Robot Operating System_ es un middleware de código abierto formado por un conjunto de bibliotecas de software y herramientas que ayudan a crear aplicaciones robóticas. Desde controladores hasta algoritmos de última generación y con potentes herramientas de desarrollo, ROS contiene todo lo necesario para crear proyectos de robótica. Actualmente se divide en 2 ramas: ROS y ROS 2, que se desarrollan de forma paralela en diferentes distribuciones.
 
 ROS funciona usando procesos llamados **nodos**. Cada nodo realiza una tarea distinta: por ejemplo, un nodo podría leer la hora del día del ordenador, mientras que otro podría recibir la hora y comunicarla por voz. Para permitir la comunicación asíncrona entre nodos se usan _ **topics** _, canales en los que los nodos **publican** información si su propósito es dar información a otros, o a los que se **suscriben** si van a leer cierta información y procesarla, estos _topics_ tienen nombre como _/hora_ o _/sector_, que se utilizan para identificarlos, suscribirse y publicar. Cada nodo puede ser a la vez suscriptor de uno o más nodos y publicar en uno o varios nodos, y pueden usar distintos mensajes: como _int64_ si solo se quiere publicar un número, o _string_ si se quiere publicar una palabra, una frase o mensajes propios con varios parámetros para usos más específicos.
 
@@ -240,19 +234,13 @@ Por esta razón, y dado que el objetivo del proyecto no contempla la migración 
 
 ## 3.2 Diálogo
 
-El diálogo es la forma principal de interactuar con Reachy: permite comunicarse con él, darle órdenes o ayudarle cuando no sepa qué hacer. Para integrar esta función se ha utilizado Dialogflow
+El diálogo es la forma principal de interactuar con Reachy: permite comunicarse con él, darle órdenes o ayudarle cuando no sepa qué hacer. Para integrar esta función se ha utilizado Dialogflow, una API (Application Programming Interface) de Google que es capaz de entender el lenguaje natural y que provee infraestructura para recrear conversaciones y construir diálogos con el fin de interactuar con el usuario de manera fluida.
 
-# 4
-, una API (Application Programming Interface) de Google que es capaz de entender el lenguaje natural y que provee infraestructura para recrear conversaciones y construir diálogos con el fin de interactuar con el usuario de manera fluida.
-
-Para integrar esta API en ROS se ha usado la implementación de Inteligent Robotics Lab (fmrico, 2021)para la detección del habla y Festival
-
-# 5
- para controlar el sonido y traducir el texto a sonido (_text to speech)_. Se usan el nodo _Reachy\_speech_ de creación propia y el launcher _gb\_dialog\_services\_soundplay_ de gb\_dialog.
+Para integrar esta API en ROS se ha usado la implementación de Inteligent Robotics Lab (fmrico, 2021)para la detección del habla y Festival para controlar el sonido y traducir el texto a sonido (_text to speech)_. Se usan el nodo _Reachy\_speech_ de creación propia y el launcher _gb\_dialog\_services\_soundplay_ de gb\_dialog.
 
 El nodo _Reachy\_speech_ publica en el nodo _action_ qué acción se ha pedido por voz.
 
-![](RackMultipart20221024-1-oytz_html_443be1fc580e679.png)
+![imagen](https://user-images.githubusercontent.com/60138802/197552566-ab7a177c-9213-4d69-b6df-423c651da318.png)
 
 _Figura 7 Esquema de funcionamiento de DialogFlow._
 
@@ -270,7 +258,7 @@ La detección visual se realiza usando dos nodos:
 
 **usb\_cam camera\_subscriber** que se suscribe al topic _/usb\_cam/image\_raw_ para obtener las imágenes de la cámara y al topic _/action_, en el que el nodo_ **Reachy\_speech** _publica las diferentes acciones que se han comunicado a Reachy de forma verbal. Con esta información el nodo procesa las imágenes de acuerdo a lo que se le ha pedido a Reachy y tras esto envía los mensajes necesarios al controlador de los motores publicando en el topic _/motor\_msg._
 
-![](RackMultipart20221024-1-oytz_html_5174b7a8aae9bdae.png)
+![imagen](https://user-images.githubusercontent.com/60138802/197552661-b400ae68-11ba-4bff-8454-1a7e4bf65bad.png)
 
 _Figura 8 Esquema de comunicación de los topics relacionados con la visión artificial._
 
@@ -282,11 +270,11 @@ Para realizar el seguimiento de caras se ha usado la función faceCascade.detect
 
 Una vez se tienen las coordenadas de la persona, se saca el sector en el que se encuentra y se publica un mensaje en _/motor\_msg_ con la información necesaria.
 
-![](RackMultipart20221024-1-oytz_html_ae2d55f68fe4c98c.png)
+![imagen](https://user-images.githubusercontent.com/60138802/197552705-73c4a56e-e9a1-4ad7-a4b6-2f1cb06b2cd3.png)
 
 _Figura 9 Visualización de división en sectores y reconocimiento de cara._
 
-![Shape4](RackMultipart20221024-1-oytz_html_a1358b2ee7845609.gif)
+![imagen](https://user-images.githubusercontent.com/60138802/197552748-9fbe4fdc-7cef-40d5-b5c8-cbd89a41db97.png)
 
 _Figura 10 Detección de caras antes (izq.) y después del filtrado (der.)._
 
@@ -300,15 +288,15 @@ Por defecto, se seguirá a una persona si se pide tan solo seguir a algo. Si se 
 
 En caso usar el "modo de seguimiento", si Reachy no encuentra ningún objetivo girará la cabeza buscando un objetivo, si tras esto no se detecta ningún objeto o persona a quien seguir, se "apagará", colocándose en posición de reposo hasta que alguien interactúe con él de nuevo.
 
-![](RackMultipart20221024-1-oytz_html_801ac5119b2d2443.png)
+![imagen](https://user-images.githubusercontent.com/60138802/197552800-41571817-fab7-4d9a-a00d-c871d19e007c.png)
 
 _Figura 11 Imagen con cubo amarillo detectado (izq.) y filtro de color(der.)._
 
-![](RackMultipart20221024-1-oytz_html_c5ef3704c104505c.png)
+![imagen](https://user-images.githubusercontent.com/60138802/197552828-19996528-61e4-467d-8f68-b93de751f572.png)
 
 _Figura 12 Imagen con cubo azul detectado (izq.) y filtro de color(der.)._
 
-![](RackMultipart20221024-1-oytz_html_e33eb6703b877e17.png)
+![imagen](https://user-images.githubusercontent.com/60138802/197552897-c3a9150c-2cf9-4fe3-9680-25def159315c.png)
 
 _Figura 13 Video demostración del filtro de color_
 
@@ -318,13 +306,13 @@ Una vez conseguida esta aproximación, se ha pasado a usar esferas en vez de cub
 
 Para detectar los círculos en una imagen se usará la función _HoughCircles()_ de _openCv,_ que detecta todos los posibles circules de una imagen que se le pasa como parámetro.
 
-![](RackMultipart20221024-1-oytz_html_cf1265e217e97625.png)
+![imagen](https://user-images.githubusercontent.com/60138802/197552945-870bd2b0-cd11-47a0-a215-61947cdfe635.png)
 
 _Figura 14 detección de círculos en fotograma sin procesar._
 
 La selección de color se ha realizado aplicando una máscara de color a la imagen que se le pasa a la función _HoughCircles()_ (OpenCV, 2022), de forma que recibe una imagen con un fondo negro en la que solo los elementos del color seleccionado aparece en escala de grises.
 
-![](RackMultipart20221024-1-oytz_html_67a41f72253d2c4c.png)
+![imagen](https://user-images.githubusercontent.com/60138802/197552965-e1a3c8a5-1485-4c85-bc9d-b0725226af44.png)
 
 _Figura 15 detección de círculos sin contexto._
 
@@ -334,31 +322,31 @@ De esta forma el algoritmo de detección de esferas sigue los siguientes pasos:
 
 - Se transforma la imagen del espacio de color RGB (Red, Green, Blue) a HSV ( Hue, saturation, Value), al realizar este cambios cada píxel de la imagen pasa de tener 3 valores que indican la intensidad de los colores rojo verde y azul a tener 3 valores que marcan el tono, la saturación y el valor. Este cambio facilita el procesamiento de la imagen al ordenador.
 
-![](RackMultipart20221024-1-oytz_html_dbd546752c8bedad.jpg)
+![imagen](https://user-images.githubusercontent.com/60138802/197553012-fc1b3ebe-d660-479a-88fc-e21c9e258935.png)
 
 _Figura 16 Espacio de color RGB (izq.) y HSV (der.)._
 
 - Tras esto, se le aplica un filtro la imagen, obteniendo una nueva imagen en el que los objetos del color deseado aparecen representados en blanco y el resto de imagen es un fondo negro.
 
-![](RackMultipart20221024-1-oytz_html_54a10a4627238561.png)
+![imagen](https://user-images.githubusercontent.com/60138802/197553036-b8a20987-af5d-4d5f-a2a7-3a6b864f1779.png)
 
 _Figura 17 Imagen tras el filtro de color._
 
 - Una vez obtenida la imagen en blanco y negro, se modifica detectando cada píxel blanco y seleccionando los 25 pixeles que le rodean, creando así un área a su alrededor y eliminando errores de ruido dentro del objeto que puedan aparecer por diferencias en la iluminación.
 
-![](RackMultipart20221024-1-oytz_html_306ecb723554f90f.png)
+![imagen](https://user-images.githubusercontent.com/60138802/197553075-99492715-9388-43a0-aaa6-ce318a0c1e6d.png)
 
 _Figura 18 Imagen con áreas agrandadas_
 
 - En cuarto lugar se crea una copia de la imagen original en escala de grises, y se le aplica como máscara la imagen anterior, de esta se obtendrá una nueva imagen en la que los objetos del color seleccionado y sus alrededores se verán en escala de grises mientras que el resto de la imagen será un fondo negro.
 
-![](RackMultipart20221024-1-oytz_html_7ca41fc419828f3f.png)
+![imagen](https://user-images.githubusercontent.com/60138802/197553175-83963423-a0df-4ee2-9f28-7b53ee791871.png)
 
 _Figura 19 Imagen en escala de grises una vez aplicada la máscara._
 
 - Una vez obtenida esta imagen, se le pasará a la función _Houghcircles()_ de OpenCV, que detectará los círculos en la imagen y obtendrá una lista con las coordenadas y el radio de cada uno.
 
-![](RackMultipart20221024-1-oytz_html_7ca41fc419828f3f.png)
+![imagen](https://user-images.githubusercontent.com/60138802/197553205-917c30dc-6f9f-4ed7-a971-5c1f8358f50e.png)
 
 _Figura 20 Detección de círculos en la imagen procesada (izq.) e imagen usada por Houghcircles() (der.)._
 
@@ -374,7 +362,7 @@ _( [https://youtu.be/ctNB9VVMps4](https://youtu.be/ctNB9VVMps4) )._
 
 Para permitir que el robot se mueva se han usado dos tipos de motores: dos servomotores Dynamixel AX18-A (análogo al modelo AX12 de la misma compañía, pero más moderno) para el movimiento del cuello, y dos Dynamixel XL-320 para el movimiento de las antenas.
 
-![Shape5](RackMultipart20221024-1-oytz_html_d53fb78c5c5198d8.gif)
+![imagen](https://user-images.githubusercontent.com/60138802/197553242-4fc081b3-8adf-49ee-819b-333623fbcb91.png)
 
 _Figura 22 Dynamixel AX18 (izq.) y XL-320 (der.)._
 
@@ -384,7 +372,7 @@ Para controlar los motores usando ROS se ha usado la implementación de Dynamixe
 
 Se ha usado además la aplicación Dynamixel Wizard 2.0 para configurar el identificador y la velocidad de movimiento de los motores, limitándola a 200 revoluciones por minuto para evitar que el exceso de velocidad dañe el cuello del robot debido a la inercia producida por el peso de la cabeza.
 
-![](RackMultipart20221024-1-oytz_html_d1d3cd9c03096608.png)
+![imagen](https://user-images.githubusercontent.com/60138802/197553263-ed99f3e5-2900-4de1-a48c-b7e01dc83cbc.png)
 
 _Figura 23 Interfaz de la aplicación Dynamixel Wizard 2.0._
 
@@ -401,11 +389,11 @@ Para el seguimiento, el programa toma la posición actual de ambos motores. Si e
 
 Para el resto de las acciones se comprueba el campo _motor\_action_ y dependiendo del mensaje se toman diferentes acciones. Por ejemplo, si la acción es negar se mueve el motor con ID 1 hacia un lado y hacia el otro para simular que está negando con la cabeza, si el mensaje es asentir se mueve el motor con ID 2 hacia arriba y hacia abajo.
 
-![Shape6](RackMultipart20221024-1-oytz_html_8bcff25e31da9d86.gif)
+![imagen](https://user-images.githubusercontent.com/60138802/197553304-4b26fbe2-9910-4f40-bcc2-a50fea5059b6.png)
 
 _Figura 24 Prototipo de la cabeza para probar el seguimiento._
 
-![](RackMultipart20221024-1-oytz_html_641d69e0cfe7d12f.png)
+![imagen](https://user-images.githubusercontent.com/60138802/197553323-2174f04f-0150-4045-9477-f8c5ec0a6e7d.png)
 
 _Figura 25 Video demostración de movimiento._
 
@@ -413,7 +401,6 @@ _( [https://www.youtube.com/watch?v=5C3LvWXiNrA](https://www.youtube.com/watch?v
 
 Tras implementar este movimiento se ha modificado para conseguir que sea más fluido, añadiendo en primera instancia un sistema que en lugar de usar sectores fijos calcula la distancia entre el objeto a seguir y el centro de la imagen para moverla cabeza más o menos en función de esta, de esta forma utiliza "pasos" de distintas longitudes, por ejemplo, suponiendo que Reachy se encuentra en su posición por defecto mirando hacia el frente (con ambos motores en la posición 500), si el objeto se encuentra cerca del centro de la imagen, se moverá el motor de la posición 500 a la 515, si el objeto detectado se encuentra en el borde dela imagen, se moverá de la posición 500 a la 550, evitando así dar varios "pasos" cortos hasta llegar a la posición.
 
-![](RackMultipart20221024-1-oytz_html_f53bc78a6c197d96.png)
 
 _Figura 26 Movimiento con pasos_
 
@@ -423,7 +410,7 @@ Se ha implementado por último un controlador proporcional derivativo (PD) (Item
 
 **D** es el componente diferencial que responde a la velocidad en la que el error de control cambia, su valor es multiplicado por el coeficiente de acción-derivada KD y sumado al componente **P** que actúa proporcionalmente al error. En el caso de Reachy, el error sería la distancia entre el objeto buscado y el centro de la imagen.
 
-![](RackMultipart20221024-1-oytz_html_676887022d9535c7.png)
+![imagen](https://user-images.githubusercontent.com/60138802/197553443-5eff6251-4e35-4cc5-a24e-d553f8cd3770.png)
 
 _Figura 27 Sistema de control PD. (carakenio73)_
 
@@ -451,11 +438,11 @@ A pesar de partir de la base del modelo de Reachy creado por Pollen robotics (La
 
 Para la impresión 3D de las piezas se ha usado la impresora modelo Sigma D25 de la empresa BCN3D y un desarrollo en espiral. Este desarrollo consiste, en este caso, en imprimir piezas pequeñas para comprobar que encajan, y tras esto ir modificándolas si fuera necesario para imprimir piezas cada vez más grandes una vez es seguro que las tolerancias son correctas. Se han producido varias iteraciones de cada pieza, pero solo se han incluido en el documento las finales.
 
-![](RackMultipart20221024-1-oytz_html_1772b7bab4e6622f.jpg)
+![imagen](https://user-images.githubusercontent.com/60138802/197553500-b8c1c1f2-2d9e-45be-aed3-86592a4685ad.png)
 
 _Figura 30 Impresora 3D Sigma D25._
 
-![Shape8](RackMultipart20221024-1-oytz_html_db501675253280fd.gif)
+![imagen](https://user-images.githubusercontent.com/60138802/197553542-0ec4013d-7f55-4922-a001-8122f31f7e65.png)
 
 _Figura 31 Pieza completa (izq.) y primera parte impresa (der.)._
 
@@ -465,13 +452,13 @@ Para la modificación de piezas o creación de piezas nuevas se han usado los pr
 
 En este caso, en vez de usar imanes y rodamientos para unir las antenas a la cabeza se usará una pieza modelada en 3D que cree una conexión fija entre los motores y la pieza que sujeta la antena.
 
-![](RackMultipart20221024-1-oytz_html_6f4037c26e7003b5.jpg)
+![imagen](https://user-images.githubusercontent.com/60138802/197553580-5dbc93b6-822b-4879-9867-89fc04867b4c.png)
 
 _Figura 32 Primeras iteraciones de la pieza (izq.) y pieza que sujeta la antena (der.)._
 
 También ha sido necesario modificar la interfaz que une el motor a la antena para adaptarlo a los motores AX-12.
 
-![](RackMultipart20221024-1-oytz_html_aeddf9048939accc.jpg)
+![imagen](https://user-images.githubusercontent.com/60138802/197553597-c1c1008d-0f66-47c1-ab99-c8ff0f832585.png)
 
 _Figura 33 Interfaz motor-antena final._
 
@@ -479,27 +466,27 @@ _Figura 33 Interfaz motor-antena final._
 
 La cara original de Reachy está creada para sujetar dos cámaras que actúan de ojos, los motores de las antenas y un sistema de procesamiento. En este caso se ha usado una sola cámara, por lo que se ha modificado la parte frontal de la cabeza para usar la webcam adecuada.
 
-![Shape10](RackMultipart20221024-1-oytz_html_7ec0d89a4c7d4936.gif)
+![imagen](https://user-images.githubusercontent.com/60138802/197553633-0d37a746-d9ff-4d9d-b681-a60e8c57ece2.png)
 
 _Figura 34 Diferentes prototipos de la cara de Reachy._
 
 Tras modificar la parte frontal, se ha optado por un diseño parecido al original de Reachy pero cambiando el tamaño y la posición de los ojos para adatarlo al hardware usado y a la forma de sujeción, se ha retocado también el interior para eliminar los soportes para cámaras existentes, y se ha añadido un soporte para la cámara web usada.
 
-![](RackMultipart20221024-1-oytz_html_b1df2eee3f613c98.png)
+![imagen](https://user-images.githubusercontent.com/60138802/197553661-4ed557c6-5dc5-4cd9-9a80-8d662ccb5d4f.png)
 
 _Figura 35 Parte posterior de la cara modificada para el uso de una sola cámara._
 
-![Shape12](RackMultipart20221024-1-oytz_html_7312dc1a894f349d.gif)
+![imagen](https://user-images.githubusercontent.com/60138802/197553683-f5912c9a-7147-4164-b4ef-0a4777025ec7.png)
 
 _Figura 36 Parte delantera de la cabeza de Reachy impresa en 3D._
 
 Se ha modificado también la parte trasera de la cabeza para usar los motores Dynamixel AX-12, eliminando los soportes de los motores, pues los Dynamixel AX12 pueden atornillarse directamente a la pieza. Se han modificado a su vez los agujeros de las antenas y los soportes de estas para permitir el movimiento tras haber cambiado la posición de los motores.
 
-![](RackMultipart20221024-1-oytz_html_dc3c85941666163e.png)
+![imagen](https://user-images.githubusercontent.com/60138802/197553719-80b2fe36-a6eb-43cb-857f-3177152780e3.png)
 
 _Figura 37 Parte trasera de la cabeza._
 
-![](RackMultipart20221024-1-oytz_html_b0a45edb3aa45433.jpg)
+![imagen](https://user-images.githubusercontent.com/60138802/197553745-3cfacc9c-ebdc-4ab1-aed0-3ea583e8753b.png)
 
 _Figura 38 Pieza trasera de la cabeza impresa con motores._
 
@@ -509,31 +496,31 @@ El cuello original de Reachy utiliza un mecanismo creado por Pollen robotics lla
 
 Para simplificar este mecanismo se ha usado un sistema con dos motores y dos articulaciones simples, en la base del cuello se encuentra un motor, que gira de lado a lado, y sobre este se ha montado otro motor que se mueve de arriba abajo y sobre el que se encuentra el resto de la cabeza, permitiendo así que la cabeza de nuestro Reachy simplificado se mueva en dos direcciones., de esta forma es capaz seguir a un objeto que se mueva frente a él.
 
-![Shape13](RackMultipart20221024-1-oytz_html_f078e52de51f00e1.gif)
+![imagen](https://user-images.githubusercontent.com/60138802/197553793-4b7a5aac-072b-478c-adf9-b0546cb5ab62.png)
 
 _Figura 39 Orbita joint (izq.) y cuello modificado (der.)._
 
-![](RackMultipart20221024-1-oytz_html_c16b5b4566260042.jpg)
+![imagen](https://user-images.githubusercontent.com/60138802/197553831-cd6cda74-3712-455e-896f-07cfd7a30baf.png)
 
 _Figura 40 Cuello modificado impreso._
 
 También se ha adaptado el cuello que conecta con la cabeza permitiendo así imprimir en una sola pieza la conexión de los motores a la cabeza.
 
-![Shape15](RackMultipart20221024-1-oytz_html_70e6bd345abc76be.gif)
+![imagen](https://user-images.githubusercontent.com/60138802/197553877-8a9b7b48-97d9-402d-bb4a-777ad2c7f23a.png)
 
 _Figura 41 Conexión modificada (azul) y original (blanco)._
 
-![Shape17](RackMultipart20221024-1-oytz_html_5a003362b4dcf644.gif)
+![imagen](https://user-images.githubusercontent.com/60138802/197553906-754f56ff-9300-4005-afb1-0679fe91a2f5.png)
 
 _Figura 42 Conexión de la cabeza y el cuello modificada impresa._
 
 Tras diseñar todas las piezas, se puede observar en Blender una simulación del robot Reachy, y una vez impresas todas las piezas, el montaje completo del robot.
 
-![](RackMultipart20221024-1-oytz_html_b179bc7a1ffe3be4.png)
+![imagen](https://user-images.githubusercontent.com/60138802/197553936-cc27acd4-21d9-4661-b30a-5293c47bc670.png)
 
 _Figura 43 Estructura de Reachy completa._
 
-![](RackMultipart20221024-1-oytz_html_df568656cbe46e93.jpg)
+![imagen](https://user-images.githubusercontent.com/60138802/197553963-a51b298c-fcf0-4c92-b532-c99f708511ec.png)
 
 _Figura 44 Reachy completo_
 
@@ -624,7 +611,7 @@ Este trabajo sería fácilmente expandible. Debido al modularidad del proyecto s
 
 También se podría trabajar en un futuro mejorando el hardware existente, usando dos cámaras distintas para obtener una visión en estéreo y así poder calcular la profundidad o usando una cámara RGBD que utilice sistemas de visión con profundidad para obtener una nube de puntos a la vez que una imagen. Otra opción sería cambiar el procesador a una Jetson nano, lo que permitiría aumentar la capacidad de cómputo y el uso de algoritmos de visión más sofisticados como el reconocimiento de caras individuales, pero aumentaría el presupuesto del proyecto considerablemente.
 
-![](RackMultipart20221024-1-oytz_html_4f0ecac420d54f62.jpg)
+![imagen](https://user-images.githubusercontent.com/60138802/197554099-5d52c6d4-837f-49d9-9470-732275767ae1.png)
 
 _Figura 45 Proyecto de Reachy de Robotics CoLab_
 
