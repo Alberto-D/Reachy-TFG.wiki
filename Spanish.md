@@ -6,9 +6,9 @@ ESCUELA TÉCNICA SUPERIOR DE INGENIERÍA DE TELECOMUNICACIÓN
 
 GRADO EN INGENIERÍA DE ROBÓTICA SOFTWARE
 
-# **TRABAJO FIN DE GRADO**
+ **TRABAJO FIN DE GRADO**
 
-# **CONSTRUCCIÓN Y DESPLIEGUE DEL ROBOT REACHY SIMPLIFICADO**
+ **CONSTRUCCIÓN Y DESPLIEGUE DEL ROBOT REACHY SIMPLIFICADO**
 
 Autor: Alberto Delgado del Cerro
 
@@ -20,10 +20,7 @@ Curso académico 2021/2022
 
 Desde la primera aparición del término "robot" en la obra _Rossum's Universal Robots,_ los humanos han imaginado máquinas con las que interactuar. A lo largo de la historia se han creado multitud de robots humanoides que permitan una interacción cómoda con personas, desde el precario Elektro de Joseph Barnett hasta la innovadora Sophia, creada por la compañía Hanson Robotics.
 
-Este proyecto pretende crear una versión simplificada del robot Reachy
-
-# 1
- , un robot humanoide de acceso libre de la empresa Pollen Robotics creado precisamente para interactuar con personas. Esta versión utilizará ROS (_Robot Operating System_) para controlar las funciones y una Raspberry Pi como procesador, por lo que su coste será mucho menor que el del proyecto original.
+Este proyecto pretende crear una versión simplificada del robot Reachy, un robot humanoide de acceso libre de la empresa Pollen Robotics creado precisamente para interactuar con personas. Esta versión utilizará ROS (_Robot Operating System_) para controlar las funciones y una Raspberry Pi como procesador, por lo que su coste será mucho menor que el del proyecto original.
 
 La realización de este proyecto se fundamenta en tres partes principales: movimiento, visión e interacción con el humano, que se desarrollarán de forma separada para unirse finalmente obteniendo un robot que pueda realizar las tres tareas de forma coordinada.
 
